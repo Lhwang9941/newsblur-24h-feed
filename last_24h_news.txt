@@ -1,3 +1,1117 @@
+Future of AI
+Unknown
+Unknown Publisher
+2026-12-20
+14:12:38 UTC
+23:12:38 KST
+
+Future of AI13 points by Mahdiii 45 minutes ago  | past | favorite | 10 comments
+Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?
+Consider applying for YC's Spring 2027 batch! Applications are open till February 15.
+Guidelines | FAQ | Lists | API | Security | Legal | Apply to YC | Contact
+
+====================================================================================================
+
+Is KitchenAid Worth the Price? My Honest Review in 2026
+Unknown
+Unknown Publisher
+2026-12-20
+14:00:00 UTC
+23:00:00 KST
+
+Is KitchenAid Worth the Price? My Honest Review in 2026
+
+====================================================================================================
+
+My Parents Stopped Buying Prime Rib for This Cheap Juicy Cut (We Have It Every Christmas)
+Unknown
+Unknown Publisher
+2026-12-20
+13:30:00 UTC
+22:30:00 KST
+
+My Parents Stopped Buying Prime Rib for This Cheap Juicy Cut (We Have It Every Christmas)
+
+====================================================================================================
+
+What RLHF and human in the loop mean
+Unknown
+Unknown Publisher
+2026-12-20
+13:27:42 UTC
+22:27:42 KST
+
+What RLHF and human in the loop mean
+
+====================================================================================================
+
+A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened
+Unknown
+Unknown Publisher
+2026-12-20
+13:21:32 UTC
+22:21:32 KST
+
+A Genetics Firm Said It Recreated Extinct Dire Wolves. What Really  Happened
+
+====================================================================================================
+
+Joanna Gaines' Beloved Peanut Butter Balls Are Unbelievably Delicious
+Unknown
+Unknown Publisher
+2026-12-20
+13:00:00 UTC
+22:00:00 KST
+
+Joanna Gaines' Beloved Peanut Butter Balls Are Unbelievably Delicious
+
+====================================================================================================
+
+Block Anthropic traffic from your websites
+Unknown
+Unknown Publisher
+2026-12-20
+12:37:23 UTC
+21:37:23 KST
+
+Block known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables or Cloudflare.
+From https://github.com/the-shop/mitnc/tree/main#why-this-exists
+On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.
+Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.
+Review anthropic.nft, then load it:
+sudo nft --check --file anthropic.nft
+sudo nft --file anthropic.nft
+This replaces only inet block_anthropic, leaving other tables intact. It
+filters all host-input ports/protocols, including replies from blocked addresses,
+but not forwarded traffic. Keep a rollback path.
+For persistence, copy the file to /etc/nftables.d/anthropic.nft and add this to
+your existing nftables configuration after any reset commands:
+include "/etc/nftables.d/anthropic.nft"
+To uninstall, remove the include and run:
+sudo nft delete table inet block_anthropic
+Create a WAF custom rule, paste rule-inline.txt into the Expression Editor, choose Block, and deploy. It covers all proxied hostnames in the zone unless you add a hostname condition.
+Alternatively, use a reusable IP list:
+- Create an account-level custom IP list named anthropic_sources.
+- Import sources.csv, without a header.
+- Create a WAF custom rule using rule.txt, with action Block.
+CSV imports add/update entries; remove withdrawn addresses explicitly when refreshing. List quotas depend on your plan. If the inline rule exceeds Cloudflare's size limit, use the list-backed rule.
+Local updates require Python 3.10+ and curl:
+python3 data/update.py
+Refreshes data/anthropic.json and both exports; applies no
+firewall changes. Source URLs and timestamps are recorded in the JSON. Review
+the diff before deploying. Use --render to regenerate from local data or
+--check to check export consistency without fetching.
+
+====================================================================================================
+
+Block Anthropic traffic from your websites
+Unknown
+Unknown Publisher
+2026-12-20
+12:37:23 UTC
+21:37:23 KST
+
+Block known Anthropic source networks (registered ASNs and published crawler/service addresses) with nftables or Cloudflare.
+From https://github.com/the-shop/mitnc/tree/main#why-this-exists
+On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.
+Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.
+Review anthropic.nft, then load it:
+sudo nft --check --file anthropic.nft
+sudo nft --file anthropic.nft
+This replaces only inet block_anthropic, leaving other tables intact. It
+filters all host-input ports/protocols, including replies from blocked addresses,
+but not forwarded traffic. Keep a rollback path.
+For persistence, copy the file to /etc/nftables.d/anthropic.nft and add this to
+your existing nftables configuration after any reset commands:
+include "/etc/nftables.d/anthropic.nft"
+To uninstall, remove the include and run:
+sudo nft delete table inet block_anthropic
+Create a WAF custom rule, paste rule-inline.txt into the Expression Editor, choose Block, and deploy. It covers all proxied hostnames in the zone unless you add a hostname condition.
+Alternatively, use a reusable IP list:
+- Create an account-level custom IP list named anthropic_sources.
+- Import sources.csv, without a header.
+- Create a WAF custom rule using rule.txt, with action Block.
+CSV imports add/update entries; remove withdrawn addresses explicitly when refreshing. List quotas depend on your plan. If the inline rule exceeds Cloudflare's size limit, use the list-backed rule.
+Local updates require Python 3.10+ and curl:
+python3 data/update.py
+Refreshes data/anthropic.json and both exports; applies no
+firewall changes. Source URLs and timestamps are recorded in the JSON. Review
+the diff before deploying. Use --render to regenerate from local data or
+--check to check export consistency without fetching.
+
+====================================================================================================
+
+First Radial Plate Manufactured For Proxima Stellarator Fusion Power Plant
+Unknown
+Unknown Publisher
+2026-12-20
+12:34:00 UTC
+21:34:00 KST
+
+First Radial Plate Manufactured For Proxima Stellarator Fusion Power Plant (world-nuclear-news.org) 13
+			
+		 	
+				A stellarator fusion reactor is different than a tokamak fusion reactor, with a "figure eight" shape instead of a toroid (with a single hole in the middle).   World Nuclear News explains:
+In a quasi-isodynamic (QI) stellarator, the magnet coils are not flat but twisted in three dimensions — and so are the plates. Making non-planar plates to industrial quality is one of the defining manufacturing challenges of QI stellarators...
+The Stellarator Model Coil is a key milestone in Proxima Fusion's magnet programme on the path to Alpha, its net-energy-gain demonstrator, and Stellaris, the first fusion power plant. Proxima said that manufacturing stellarator components brings its engineers and industrial partners together to develop the capabilities needed for Alpha...
+In February this year, Proxima signed an agreement with the Free State of Bavaria, RWE, and Max Planck Institute for Plasma Physics to construct the world's first commercial stellarator fusion power plant at the former Gundremmingen nuclear power plant site. The memorandum of understanding outlines a roadmap to commercial fusion in Europe that begins with building demonstration stellarator Alpha near the Max Planck Institute for Plasma Physics (IPP) in Garching. When operational in the 2030s, Alpha will become the first stellarator to demonstrate net energy gain, meaning its plasma will generate more energy than it consumes. The demonstration stellarator will additionally allow Proxima and its partners to test and validate key fusion technologies under real-world conditions and in shorter development cycles, accelerating the path to building the first stellarator fusion power plant, Stellaris.
+ 
+Thanks to long-time Slashdot reader fahrbot-bot for sharing the news.
+
+====================================================================================================
+
+First Radial Plate Manufactured For Proxima Stellarator Fusion Power Plant
+Unknown
+Unknown Publisher
+2026-12-20
+12:34:00 UTC
+21:34:00 KST
+
+First Radial Plate Manufactured For Proxima Stellarator Fusion Power Plant (world-nuclear-news.org) 13
+			
+		 	
+				A stellarator fusion reactor is different than a tokamak fusion reactor, with a "figure eight" shape instead of a toroid (with a single hole in the middle).   World Nuclear News explains:
+In a quasi-isodynamic (QI) stellarator, the magnet coils are not flat but twisted in three dimensions — and so are the plates. Making non-planar plates to industrial quality is one of the defining manufacturing challenges of QI stellarators...
+The Stellarator Model Coil is a key milestone in Proxima Fusion's magnet programme on the path to Alpha, its net-energy-gain demonstrator, and Stellaris, the first fusion power plant. Proxima said that manufacturing stellarator components brings its engineers and industrial partners together to develop the capabilities needed for Alpha...
+In February this year, Proxima signed an agreement with the Free State of Bavaria, RWE, and Max Planck Institute for Plasma Physics to construct the world's first commercial stellarator fusion power plant at the former Gundremmingen nuclear power plant site. The memorandum of understanding outlines a roadmap to commercial fusion in Europe that begins with building demonstration stellarator Alpha near the Max Planck Institute for Plasma Physics (IPP) in Garching. When operational in the 2030s, Alpha will become the first stellarator to demonstrate net energy gain, meaning its plasma will generate more energy than it consumes. The demonstration stellarator will additionally allow Proxima and its partners to test and validate key fusion technologies under real-world conditions and in shorter development cycles, accelerating the path to building the first stellarator fusion power plant, Stellaris.
+ 
+Thanks to long-time Slashdot reader fahrbot-bot for sharing the news.
+
+====================================================================================================
+
+Homemade Monkey Bread
+Unknown
+Unknown Publisher
+2026-12-20
+12:00:00 UTC
+21:00:00 KST
+
+Homemade Monkey Bread
+
+====================================================================================================
+
+OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
+Unknown
+Unknown Publisher
+2026-12-20
+11:59:15 UTC
+20:59:15 KST
+
+OpenAI says it has solved one of mathematics’ most fiendish open problems, overcoming a challenge that has eluded some of the world’s best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up.
+OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics
+OpenAI’s claimed Birch and Swinnerton-Dyer solution comes weeks after Anthropic claimed to crack the Riemann hypothesis.
+In a casually worded X post, OpenAI scientist Dan Roberts said the company had made a “millennial update” to its online repository of mathematics results, claiming to have found a solution to the Birch and Swinnerton-Dyer conjecture. The conjecture is one of seven Millennium Prize problems that are widely considered some of the most formidable open challenges in the field. The Birch and Swinnerton-Dyer conjecture has stood for roughly 60 years and concerns the solutions to equations describing elliptic curves.
+As with many scientific announcements from AI labs, OpenAI’s claimed solution has yet to be independently verified. It includes a 900 page manuscript that credits an unnamed internal OpenAI model and computational proof written in the Lean programming language, which allows results to be checked without following the underlying mathematical reasoning.
+The result has yet to be publicly accepted by the Clay Mathematics Institute, which administers the Millennium Prize and offers a $1 million bounty for each problem solved. Under the institute’s rules, a proposed solution must be published and withstand at least two years of scrutiny before it can be considered for the prize, during which time it must have “received general acceptance in the global mathematics community.”
+The conjecture could be the third Millennium Prize Problem to fall with the help of an unreleased frontier AI model in nearly as many months. In September, OpenAI claimed to have cracked the Navier-Stokes problem, which concerns the flow of fluids. In November, Anthropic mathematician Levent Alpöge claimed to have solved the Riemann hypothesis with the help of Claude. The Riemann hypothesis, which was first proposed in 1859, concerns the distribution of prime numbers, was widely regarded as one of the most important and difficult unsolved problems in mathematics.
+The consensus among mathematicians I’ve spoken to, and those who have weighed in publicly, is that the earlier results appear to hold up. Whether AI-assisted solutions qualify for the Millennium Prize, however, remains to be seen. The Clay Institute’s president Martin Bridson previously told BBC News that it was unclear whether mathematicians who used AI tools to solve the problems would be eligible to claim the prize. The rules “were drawn up in a pre-AI era,” he said.
+In the quarter-century since the prize was established, only one of the problems has been officially solved: The Poincaré conjecture, a problem in topology concerning three-dimensional spaces. Russian mathematician Grigori Perelman, who solved the problem in the early 2000s, famously turned down the $1 million prize.
+The relatively muted announcement, unaccompanied by a press release or detailed write up and largely leaves mathematicians to digest the results themselves, stands in stark contrast to the fanfare (and controversy) surrounding OpenAI’s previous Millennium Prize announcement and its unveiling of considerably less seismic mathematical results earlier this year. It reflects what appears to be an emerging norm among AI labs. Anthropic largely left the announcement of the Riemann hypothesis to Alpöge, whose casual language and social media posts rankled many mathematicians.
+The shift comes amid growing criticism from mathematicians and other scientists who have described the deluge of AI-generated research coming out of AI labs as slop, with much of the burden of vetting and contextualizing results falling on the scientific community. The lack of transparency over how these results are produced, how they credit other researchers, and how much they cost remain a concern. A similar approach to announcing scientific advances is emerging in other disciplines, too, with Anthropic releasing a slew of “discoveries” in biology this week.
+
+====================================================================================================
+
+Cloudflare blocks users who try to avoid being fingerprinted
+Unknown
+Unknown Publisher
+2026-12-20
+11:13:15 UTC
+20:13:15 KST
+
+Cloudflare blocks users who try to avoid being fingerprinted
+
+====================================================================================================
+
+Cloudflare blocks users who try to avoid being fingerprinted
+Unknown
+Unknown Publisher
+2026-12-20
+11:13:15 UTC
+20:13:15 KST
+
+Cloudflare blocks users who try to avoid being fingerprinted
+
+====================================================================================================
+
+Holiday Baked Brie Dip
+Unknown
+Unknown Publisher
+2026-12-20
+11:00:00 UTC
+20:00:00 KST
+
+Holiday Baked Brie Dip
+
+====================================================================================================
+
+US found forever chemicals, sewage sludge in milk, beef; downplayed risk
+Unknown
+Unknown Publisher
+2026-12-20
+10:44:11 UTC
+19:44:11 KST
+
+US found forever chemicals, sewage sludge in milk, beef; downplayed risk
+
+====================================================================================================
+
+US found forever chemicals, sewage sludge in milk, beef; downplayed risk
+Unknown
+Unknown Publisher
+2026-12-20
+10:44:11 UTC
+19:44:11 KST
+
+US found forever chemicals, sewage sludge in milk, beef; downplayed risk
+
+====================================================================================================
+
+40C3 – Schedule Calendar
+Germany
+Unknown Publisher
+2026-12-20
+11:20:00 CET
+19:20:00 KST
+
+tomate, LJ
+Chiara Kristler / Malpractice, Marcin Ratajczyk / Malpractice
+tiamat
+Kae
+Emma Best
+Max Schrems
+Katja Assaf, Jörn Sobotta
+dareia, Bettina Berendt
+Gero Gerke, lukers
+Scammo, Lana
+Aljosha Judmayer, Gabriel Gegenhuber
+Tobias Wüstefeld
+Ömer Kulak
+Bianca Kastl
+sportfloh, Fabian
+Cameron, mh, Ray
+Trammell Hudson
+buecherwurm, pajowu
+Alexton, uhuspecht
+Peter Kálnai, Ettore Bordoni
+Kevin Grünstein
+Florian Vahl, Jan Gutsche
+Julia Lenke
+bunnie
+willscott
+daniel domscheit-berg
+atdotde
+Lyra Rebane
+Felix
+Florian Policnik, kantorkel, Peter Neubauer
+Kliment
+Daniil Gordeev
+Kai Biermann, Martín Steinhagen
+Ben Herzog
+Daniel v. Kirschten, maxdos
+Clemens Schöll
+Felix Schneider
+Nora Al-Badri, Laex
+0x6fe1be2, berndoJ
+Filip Pizlo
+Alisa Tretau
+cbro / Dr. med. Christian Brodowski
+Anke Domscheit-Berg
+Maxigas, Koen, Marleen
+Dennis Özcelik
+Nora Schön, Nikolaus Kockel
+Gabriela Bogk
+Manuel Hofmann
+Anna Groza (@pwnlambda)
+Paul, Maura
+paige
+Martin Tschirsich
+missytake
+Sebastian CADUS, elenos
+Oliver Ettlin
+Edoardo Mantovani
+Jaša Poly, Lisa Lux
+Arne Vogelgesang
+octoprog
+LarsDBM
+Bill Marczak
+alxd
+Andi Bräu, Bonnie, keldo
+Thomas Lohninger
+Werner Schober, Clemens Stockenreitner
+Swantje Lange
+Lee, Nono
+Danae Tapia
+Achim Vandierendonck
+Volker Dusch, Nora Dossche
+Elisabeth Niekrenz
+Maximilian Jung, Franziska Görlitz
+Hackerdude, Ella (scam.net)
+Fubiii
+Martin Chang
+Philip Magyar, jk6502
+Dreg, Clara Contreras (aka Skayara)
+Aurelie Herbelot
+Dominik, Sarah
+Kire, Rahel
+Milosch Meriac
+michele, onyinyang, Arturo Filastò
+Dongok Kim
+Simon Hanisch
+Helena
+Unicorn
+Issa Amro
+jaseg
+Pascal Schärli
+Jacopo Jannone
+kantorkel, khaleesi, Constanze Kurz, Linus Neumann, erdgeist
+vanHauser, Addison
+vox, Ammoth, lxlxth
+Bernd Sieker, Unicornlines
+Sina Kaufmann
+Stefan, Maximilian von Unwerth
+Niklas Roy a.k.a. royrobotiks
+Hermes
+Svea Eckert, Till Krause
+Dejan Mihajlović
+eldraco
+Ferdinand Doblhammer, Lea Karnutsch
+Krzysztof Zając
+Augustin Bielefeld, Alexander Willer
+Natascha Nassir-Shahnian
+yote
+Teal Starsong, Zanooda
+Ryan Castellucci
+Arne Semsrott
+Christian Werling, Julian Prein, Matti Finder
+cluosh, georg
+Özcan Oğuz
+Carolin Kemper
+Pascal Piron
+Alessandro Di Federico, Pietro Fezzardi
+DanielAW
+Markus Beckedahl
+LilaHexe
+ysf
+Aaron Ortwein
+Astrid
+rhandos, greenfox, lilly, YBCO, stb
+Dennis Schulz, Emily Tempus
+David Wischnjak, Caroline Berger
+Melanie Stein, Peter Cui
+keldo, Bonnie, Andi Bräu
+Salma M. Thalji
+Constantin
+Carmela Troncoso
+Philo
+Har-Har Links
+JulianeB
+Raphael Robert, Konrad Kohbrok
+Hexpwn
+khaleesi, Svea Windwehr
+Jos Wetzels, Wouter Bokslag
+Rithwik Jayasimha, Rithvik Vibhu
+Felix Domke, Sean "xobs" Cross
+Kaya Ercihan, Antonio Vázquez Blanco (Antón)
+Jyn
+Khrys
+Oliver Jacobsen, Niklas Vogel
+Steini
+serene
+ari, anna
+Vasil Kolev, Angel Angelov /dexterlb/
+naerrin, shebang
+Q Misell, Lina Lastname
+Helena Steinhaus
+Adam Batori, Gray Kim
+Nemo
+ZTR
+stacksmashing
+oneyoudontknow
+MEERBÄR
+Valentin
+Kim Albrecht
+David Begrich
+Karola, Albrecht
+Lyra Rebane
+opcode (Luigi Sciolla)
+Michael Stumpf (Total Refusal), Susanna Flock (Total Refusal), Robin Klengel (Total Refusal), Leonhard Müllner (Total Refusal)
+Nils Rollshausen, Heiko Kiesel
+Lea
+Thomas Roos (Roosted)
+Sebastian Felix Zappe
+Selena
+Constanze Kurz
+Marcello
+satshas
+Marlena, Merle
+Arturo Filastò
+Enno Lenze
+Jannes, Anika
+Emil Altmann
+Uli
+Yannick Westphal
+Sylvester, Christopher Kunz
+Total View, Vivien Chang
+Katharina Nocun
+Norman Müller-Schmitz, James Bonne d'age, lukas-schmukas
+fritz gobbesso, Stefan Schmidt, Eggert
+Sec, Ray
+Frederik Braun, Christian Holler
+Petr Hodina
+Lukas Radermacher
+Phil, Lorenz Vögel
+Shrish Roy
+Kurt Opsahl
+Vasile Popa
+Max Ammann, Derek Chen
+Bastien Baranoff
+Yoav Aviram
+Kairos, Malte Engeler
+Thomas Kahle
+nicoduck
+Johannes Stockhammer
+Katja Hellmund, Marie Engemann
+Tristan Hornetz
+Lawrence Piao
+Ron, Constanze Kurz
+tomate, LJ
+
+====================================================================================================
+
+40C3 – Schedule Calendar
+Germany
+Unknown Publisher
+2026-12-20
+11:20:00 CET
+19:20:00 KST
+
+tomate, LJ
+Chiara Kristler / Malpractice, Marcin Ratajczyk / Malpractice
+tiamat
+Kae
+Emma Best
+Max Schrems
+Katja Assaf, Jörn Sobotta
+dareia, Bettina Berendt
+Gero Gerke, lukers
+Scammo, Lana
+Aljosha Judmayer, Gabriel Gegenhuber
+Tobias Wüstefeld
+Ömer Kulak
+Bianca Kastl
+sportfloh, Fabian
+Cameron, mh, Ray
+Trammell Hudson
+buecherwurm, pajowu
+Alexton, uhuspecht
+Peter Kálnai, Ettore Bordoni
+Kevin Grünstein
+Florian Vahl, Jan Gutsche
+Julia Lenke
+bunnie
+willscott
+daniel domscheit-berg
+atdotde
+Lyra Rebane
+Felix
+Florian Policnik, kantorkel, Peter Neubauer
+Kliment
+Daniil Gordeev
+Kai Biermann, Martín Steinhagen
+Ben Herzog
+Daniel v. Kirschten, maxdos
+Clemens Schöll
+Felix Schneider
+Nora Al-Badri, Laex
+0x6fe1be2, berndoJ
+Filip Pizlo
+Alisa Tretau
+cbro / Dr. med. Christian Brodowski
+Anke Domscheit-Berg
+Maxigas, Koen, Marleen
+Dennis Özcelik
+Nora Schön, Nikolaus Kockel
+Gabriela Bogk
+Manuel Hofmann
+Anna Groza (@pwnlambda)
+Paul, Maura
+paige
+Martin Tschirsich
+missytake
+Sebastian CADUS, elenos
+Oliver Ettlin
+Edoardo Mantovani
+Jaša Poly, Lisa Lux
+Arne Vogelgesang
+octoprog
+LarsDBM
+Bill Marczak
+alxd
+Andi Bräu, Bonnie, keldo
+Thomas Lohninger
+Werner Schober, Clemens Stockenreitner
+Swantje Lange
+Lee, Nono
+Danae Tapia
+Achim Vandierendonck
+Volker Dusch, Nora Dossche
+Elisabeth Niekrenz
+Maximilian Jung, Franziska Görlitz
+Hackerdude, Ella (scam.net)
+Fubiii
+Martin Chang
+Philip Magyar, jk6502
+Dreg, Clara Contreras (aka Skayara)
+Aurelie Herbelot
+Dominik, Sarah
+Kire, Rahel
+Milosch Meriac
+michele, onyinyang, Arturo Filastò
+Dongok Kim
+Simon Hanisch
+Helena
+Unicorn
+Issa Amro
+jaseg
+Pascal Schärli
+Jacopo Jannone
+kantorkel, khaleesi, Constanze Kurz, Linus Neumann, erdgeist
+vanHauser, Addison
+vox, Ammoth, lxlxth
+Bernd Sieker, Unicornlines
+Sina Kaufmann
+Stefan, Maximilian von Unwerth
+Niklas Roy a.k.a. royrobotiks
+Hermes
+Svea Eckert, Till Krause
+Dejan Mihajlović
+eldraco
+Ferdinand Doblhammer, Lea Karnutsch
+Krzysztof Zając
+Augustin Bielefeld, Alexander Willer
+Natascha Nassir-Shahnian
+yote
+Teal Starsong, Zanooda
+Ryan Castellucci
+Arne Semsrott
+Christian Werling, Julian Prein, Matti Finder
+cluosh, georg
+Özcan Oğuz
+Carolin Kemper
+Pascal Piron
+Alessandro Di Federico, Pietro Fezzardi
+DanielAW
+Markus Beckedahl
+LilaHexe
+ysf
+Aaron Ortwein
+Astrid
+rhandos, greenfox, lilly, YBCO, stb
+Dennis Schulz, Emily Tempus
+David Wischnjak, Caroline Berger
+Melanie Stein, Peter Cui
+keldo, Bonnie, Andi Bräu
+Salma M. Thalji
+Constantin
+Carmela Troncoso
+Philo
+Har-Har Links
+JulianeB
+Raphael Robert, Konrad Kohbrok
+Hexpwn
+khaleesi, Svea Windwehr
+Jos Wetzels, Wouter Bokslag
+Rithwik Jayasimha, Rithvik Vibhu
+Felix Domke, Sean "xobs" Cross
+Kaya Ercihan, Antonio Vázquez Blanco (Antón)
+Jyn
+Khrys
+Oliver Jacobsen, Niklas Vogel
+Steini
+serene
+ari, anna
+Vasil Kolev, Angel Angelov /dexterlb/
+naerrin, shebang
+Q Misell, Lina Lastname
+Helena Steinhaus
+Adam Batori, Gray Kim
+Nemo
+ZTR
+stacksmashing
+oneyoudontknow
+MEERBÄR
+Valentin
+Kim Albrecht
+David Begrich
+Karola, Albrecht
+Lyra Rebane
+opcode (Luigi Sciolla)
+Michael Stumpf (Total Refusal), Susanna Flock (Total Refusal), Robin Klengel (Total Refusal), Leonhard Müllner (Total Refusal)
+Nils Rollshausen, Heiko Kiesel
+Lea
+Thomas Roos (Roosted)
+Sebastian Felix Zappe
+Selena
+Constanze Kurz
+Marcello
+satshas
+Marlena, Merle
+Arturo Filastò
+Enno Lenze
+Jannes, Anika
+Emil Altmann
+Uli
+Yannick Westphal
+Sylvester, Christopher Kunz
+Total View, Vivien Chang
+Katharina Nocun
+Norman Müller-Schmitz, James Bonne d'age, lukas-schmukas
+fritz gobbesso, Stefan Schmidt, Eggert
+Sec, Ray
+Frederik Braun, Christian Holler
+Petr Hodina
+Lukas Radermacher
+Phil, Lorenz Vögel
+Shrish Roy
+Kurt Opsahl
+Vasile Popa
+Max Ammann, Derek Chen
+Bastien Baranoff
+Yoav Aviram
+Kairos, Malte Engeler
+Thomas Kahle
+nicoduck
+Johannes Stockhammer
+Katja Hellmund, Marie Engemann
+Tristan Hornetz
+Lawrence Piao
+Ron, Constanze Kurz
+tomate, LJ
+
+====================================================================================================
+
+Google confirms sign-in requirement for extensive search results
+Unknown
+Unknown Publisher
+2026-12-20
+10:19:42 UTC
+19:19:42 KST
+
+Affiliate links on Android Authority may earn us a commission. Learn more.
+Google confirms sign-in requirement for extensive search results, blames scraping
+Dec 17, 2026 — 7:17 AM ET
+Get more Android Authority in Google
+Add to favorites
+- Google has confirmed that it now asks users to sign in after the third page of search results.
+- The company claimed that this change was meant to combat spam and abuse, such as automated scraping.
+- It also argued that most users shouldn't be affected as they usually find their desired results on the first page.
+Google has long allowed you to search the web without creating an account. Unfortunately, the company recently instituted a change which means users need to log in after the third page of results. The search giant has now confirmed this move while outlining its reasons.
+A Google spokesperson acknowledged this Search change in an emailed response to Android Authority:
+We regularly take steps to protect our services from spam and abuse.
+The company explained that it needed to combat large-scale automated scraping. It claims that people can still use Google Search without an account, as most users will find their desired search results on the first page. It acknowledged that users who are knee-deep in multiple pages of search results will be prompted to sign into their Google account to prove they’re human.
+In any event, it looks like this is a new reality for Google Search users who sometimes search in incognito mode. It’s also worth noting that we are only seeing this restriction on desktop browsers, while Android browsers seem to work just fine.
+Enjoyed this? Get more Android Authority in Google
+Add to favorites
+
+====================================================================================================
+
+Google confirms sign-in requirement for extensive search results
+Unknown
+Unknown Publisher
+2026-12-20
+10:19:42 UTC
+19:19:42 KST
+
+Affiliate links on Android Authority may earn us a commission. Learn more.
+Google confirms sign-in requirement for extensive search results, blames scraping
+Dec 17, 2026 — 7:17 AM ET
+Get more Android Authority in Google
+Add to favorites
+- Google has confirmed that it now asks users to sign in after the third page of search results.
+- The company claimed that this change was meant to combat spam and abuse, such as automated scraping.
+- It also argued that most users shouldn't be affected as they usually find their desired results on the first page.
+Google has long allowed you to search the web without creating an account. Unfortunately, the company recently instituted a change which means users need to log in after the third page of results. The search giant has now confirmed this move while outlining its reasons.
+A Google spokesperson acknowledged this Search change in an emailed response to Android Authority:
+We regularly take steps to protect our services from spam and abuse.
+The company explained that it needed to combat large-scale automated scraping. It claims that people can still use Google Search without an account, as most users will find their desired search results on the first page. It acknowledged that users who are knee-deep in multiple pages of search results will be prompted to sign into their Google account to prove they’re human.
+In any event, it looks like this is a new reality for Google Search users who sometimes search in incognito mode. It’s also worth noting that we are only seeing this restriction on desktop browsers, while Android browsers seem to work just fine.
+Enjoyed this? Get more Android Authority in Google
+Add to favorites
+
+====================================================================================================
+
+Show HN: A web browser for going down rabbit holes
+Unknown
+Unknown Publisher
+2026-12-20
+09:50:06 UTC
+18:50:06 KST
+
+I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?
+After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io
+Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter "Focus mode" and browse normally.
+It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority.
+The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!)
+I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place.
+I'd love to hear what you think, good or bad!
+
+====================================================================================================
+
+Show HN: A web browser for going down rabbit holes
+Unknown
+Unknown Publisher
+2026-12-20
+09:50:06 UTC
+18:50:06 KST
+
+I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?
+After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io
+Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter "Focus mode" and browse normally.
+It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority.
+The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!)
+I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place.
+I'd love to hear what you think, good or bad!
+
+====================================================================================================
+
+XKCD Comic 'Internet Friends' Raises Question: Has the Internet Lost Its Sense of Community?
+Unknown
+Unknown Publisher
+2026-12-20
+09:34:00 UTC
+18:34:00 KST
+
+XKCD Comic 'Internet Friends' Raises Question: Has the Internet Lost Its Sense of Community? (cnet.com) 37
+			
+		 	
+				XKCD cartoonist Randall Munroe won a Hugo Award in 2014 for his 3,102-image strip "Time."  This week he released another
+long-form strip that CNET says "turns the clock back to the magic of the early, open web," while also offering some hope.
+"At the very least, it'll make you wistful for a simpler time before AI chatbots, social media algorithms and misinformation-packed echo chambers."
+  Internet Friends, the latest in the long-running webcomic by Randall Munroe, serves as a history lesson of sorts, taking the reader through the evolution of the online experience from the early dial-up days of discovery and shared joy to the walled garden of slop and commerce we are currently immersed in.  I'm not one to read webcomics regularly, but I'd be lying if I didn't say this one didn't make me yearn for an era long since past. The whole thing is a journey that takes our faceless, nameless hero through the trenches of the internet's past, then comes full circle.... That's where the happiness lives: through that basic, necessary element of human connection — which is something, last time I checked, that AI can't accomplish. 
+Perhaps it's due to my age and nostalgia for those early days of the internet, back when it was called the World Wide Web. It only took about five minutes to get through the comic, and while I didn't get every reference, phrases like "My spoon is too big," "Trogdor" and "The cake is a lie" got me misty-eyed.   
+The author remembers his 1994 Compaq Presario, adding that "going online for the first time
+was life-changing."  Forums on online services like CompuServe, Prodigy, AOL were replaced by
+early social networks like Friendster and MySpace, web-based aggregators like like Digg and StumbleUpon.  But "In the early 2010s, when apps like Facebook became available on smartphones, the era of Web 2.0 turned into the accessible, unavoidable, always-on online experience we know today. 
+"Add in all the AI noise that has been clouding all my feeds in recent years, and what you have now is an internet I actively avoid. Social apps have been deleted from my phone, and I've implemented personal screen time limits so I can remember to be present with friends and family."
+Does this strike a chord with Slashdot readers?  Anyone else feel wistful when they hear names like Napster, Netscape, Winamp, or GeoCities? How do you remember the 1990s — the days when Slashdot first started publishing?
+Share your own thoughts in the comments about the dawn of the internet, any assessments of its progress over the decades, and your own thoughts and perspective on what exactly has changed.
+And has the internet lost its sense of community?
+
+====================================================================================================
+
+XKCD Comic 'Internet Friends' Raises Question: Has the Internet Lost Its Sense of Community?
+Unknown
+Unknown Publisher
+2026-12-20
+09:34:00 UTC
+18:34:00 KST
+
+XKCD Comic 'Internet Friends' Raises Question: Has the Internet Lost Its Sense of Community? (cnet.com) 37
+			
+		 	
+				XKCD cartoonist Randall Munroe won a Hugo Award in 2014 for his 3,102-image strip "Time."  This week he released another
+long-form strip that CNET says "turns the clock back to the magic of the early, open web," while also offering some hope.
+"At the very least, it'll make you wistful for a simpler time before AI chatbots, social media algorithms and misinformation-packed echo chambers."
+  Internet Friends, the latest in the long-running webcomic by Randall Munroe, serves as a history lesson of sorts, taking the reader through the evolution of the online experience from the early dial-up days of discovery and shared joy to the walled garden of slop and commerce we are currently immersed in.  I'm not one to read webcomics regularly, but I'd be lying if I didn't say this one didn't make me yearn for an era long since past. The whole thing is a journey that takes our faceless, nameless hero through the trenches of the internet's past, then comes full circle.... That's where the happiness lives: through that basic, necessary element of human connection — which is something, last time I checked, that AI can't accomplish. 
+Perhaps it's due to my age and nostalgia for those early days of the internet, back when it was called the World Wide Web. It only took about five minutes to get through the comic, and while I didn't get every reference, phrases like "My spoon is too big," "Trogdor" and "The cake is a lie" got me misty-eyed.   
+The author remembers his 1994 Compaq Presario, adding that "going online for the first time
+was life-changing."  Forums on online services like CompuServe, Prodigy, AOL were replaced by
+early social networks like Friendster and MySpace, web-based aggregators like like Digg and StumbleUpon.  But "In the early 2010s, when apps like Facebook became available on smartphones, the era of Web 2.0 turned into the accessible, unavoidable, always-on online experience we know today. 
+"Add in all the AI noise that has been clouding all my feeds in recent years, and what you have now is an internet I actively avoid. Social apps have been deleted from my phone, and I've implemented personal screen time limits so I can remember to be present with friends and family."
+Does this strike a chord with Slashdot readers?  Anyone else feel wistful when they hear names like Napster, Netscape, Winamp, or GeoCities? How do you remember the 1990s — the days when Slashdot first started publishing?
+Share your own thoughts in the comments about the dawn of the internet, any assessments of its progress over the decades, and your own thoughts and perspective on what exactly has changed.
+And has the internet lost its sense of community?
+
+====================================================================================================
+
+Can Archives Remain Open in the Age of AI?
+Unknown
+Unknown Publisher
+2026-12-20
+07:51:46 UTC
+16:51:46 KST
+
+The New School Archives and Special Collections (2026) | Aleksandra Abucewicz / All rights reserved
+“There’s a stereotype of the archives as being hidden away and dusty that we’re always pushing against,” said Director of New School Archives, Wendy Scheir. “Describing materials, organizing them—everything that we do is about being able to provide access.” It is a core goal of archivists, the stewards of primary sources, to make archived items readily available to researchers. The arrival of the internet effectively transformed archival inquiry by making digital collections accessible through any laptop with an open Wi-Fi connection. Suddenly, a handwritten letter from 1910 can be downloaded and digitally highlighted for future reference.
+But in recent months, entry to The New School’s online archives has been consistently blocked by a threat coming from outside the school: AI harvesting agents, which mine the archives’ heritage data to train the Large Language Models (LLMs) of larger tech companies. The strain on servers caused by swarms of bots has resulted in ongoing site outages and delayed loading for those trying to browse the collections for research. A notice on the site now warns users of its ongoing technical problems.
+Access to the digital archives’ portal has become so limited that in recent weeks, a surge of researchers have requested on-site appointments to view materials. Aly Daley, an undergraduate in her second year at Parsons School of Design, emailed the archives after trying to view architectural plans created by Joseph Urban in the 1950s for 66 West 12th Street. Many of the drawings were digitized by the department in 2016. When Daley found that the collection page was repeatedly crashing, she booked a visit to the research room. “You would think a digital archive would be such a convenient place to see records,” she remarked. “You shouldn’t have to go into the archives.”
+Websites that share this type of heritage data are goldmines for bots building AI training sets. Aggressive harvesting has caused widespread system disruptions and emerged as an epidemic in the archives community. As a result, information professionals tasked with managing vast repositories of materials that they’ve contextualized with rich metadata have been left wondering how their role in making these sources available to the public is changing.
+Data crawling isn’t new technology. It has been integral to building the internet as we know it. This type of automated data extraction operates as though publicly available information can be used for any purpose, which is at odds with privacy law in the United States. However, data crawling has been mostly ignored because it still contributes to a dynamic, functional internet. In many instances, publishers of web content benefit. For example, search engines employing scraping tools to index websites make the sites more findable. Even archivists use crawling programs to make archival snapshots of websites that can be viewed in emulators like the Wayback Machine.
+AI has put a floodlight on crawling that has until now, quietly existed beneath the surface of our web browsing. Training new models requires an unprecedented amount of data, forcing AI bots to consume sources with a brute force that disregards established standards for trustworthy program behavior. Documents like a robots.txt—a file embedded in the infrastructure of a website that defines how pages may or may not be crawled—have been mostly respected in the past. Now these are dismissed by AI bots, along with firewalls, logins, and other attempts by site owners to filter unwanted use. Once the bots bypass these defense systems, sites collapse under the immense volume of relentless traffic.
+Archivists have been pooling knowledge in new forums established to address the present crisis of maintaining web access. Fedora, a digital preservation system developer, launched an AI Discussions Working Group for workers to share in-house remedies against the daily mob of crawlers knocking their services offline. Conversation during the September presentation turned to the expense of adopting popular cybersecurity tools produced by Cloudflare and Microsoft Azure. One institution is paying approximately $1,000 per month so their online collections can remain stable, an unsustainable cost for the less securely funded repositories that rely on open-source tools for providing access, like community or artist archives.
+Others are proactively designing policies in anticipation of requests for AI engagement with their collections. Leo S. Lo, University Librarian at the University of Virginia, recently published the UVA Archival AI Protocol, a decision framework to assist libraries and archives with defining approved applications of AI training and tools. An FAQ section covers topics like AI transcriptions of oral histories and interpretations of legacy donation agreements that were signed before AI was a consideration. Importantly, organizations who publicly endorse the protocol will receive access to a “shared, anonymized ledger of AI training requests participating institutions are receiving, along with general terms, giving insight into how peers are approaching similar requests.” Creating transparency around real-world exchanges increases the possibility of a more equitable landscape for negotiating the progress of AI products.
+While formal consultations and collaborations are ideal, the current barrage of bots in tandem with an unprecedented pace of innovation has proven that archivists may not be able to anticipate or control the way heritage data will be absorbed by AI technologies. Looming over conversations about expensive, technically complex cybersecurity tools required to maintain an online presence, is the question of what it means to continue providing open online access to heritage data in a web being devoured and reshaped by AI crawlers. Many collection donors could not have anticipated that their life’s work might be used to develop this type of technology—or be synthesized by it—when they gifted their legacy to a research community.
+Scraping, through its disruption of established methods for providing ethical and secure online access to archival data, represents only one facet of AI that contributes to the destabilization of cultural institutions as trusted sources of human knowledge. As generative AI continues to adeptly manipulate original sources to produce hyperrealistic fakes, the validity of primary sources may be increasingly called into question. A New School Archives visitor should have little reason to doubt the authenticity of a photo of Christian Dior lecturing Parsons students in the 1950s at this time, for example, but moving forward, information specialists must consider new practices for preserving the provenance of born-digital material transferred to their care.
+Public debate around how to safely control digital information has existed since the early years of the web. Joshua Sternfeld, a historian interested in AI’s influence on scholarship, frames the stakes as existential in the current moment: “Trust is the central currency by which libraries, archives, and museums operate. If AI erodes trust, as we are witnessing within so many other sectors of our society, we lose a critical connection to our past and our capacity for planning the future.”
+Users share the responsibility for maintaining a healthy ecosystem of information exchange. Sternfeld muses that many online researchers might enjoy “chatting” with archival collections. While agents may help to compress the critical and time-consuming stage of sorting through digital search results, he warns that these tools are not objective. The output of agents is influenced by their training sets and system limitations. Sternfeld labels this as “provenance laundering”—the process of LLMs injecting the knowledge they have collected from various sources available to them online into the results returned in a query. AI hallucinations in this context can produce invented histories and misleading summaries of collections.
+Thoroughly weighing risks against the rewards of adopting nascent technology is an obvious best practice that tech companies have asked the public to sidestep in the forceful rollout of AI. At the time of writing this article, the New School Archives is a month into a live trial of a new cybersecurity service for their online digital archives. The program, Azure Front Door, stops the free flow of traffic with a page that requests confirmation that a visitor is human. Since its installation, the site has remained online, but the success is tempered by the fact that “good bots,” like those that make sites more discoverable across the web, are being filtered along with unwelcome crawlers. Even if stationing guards at website entrances this way ultimately affects the human experience by reducing the visibility of certain URLs, it may be necessary while we wait to see the broader impact of AI scraping.
+
+====================================================================================================
+
+TypeScript's new Content Mapper API is a big deal
+Unknown
+Unknown Publisher
+2026-12-20
+07:48:49 UTC
+16:48:49 KST
+
+TypeScript's new Content Mapper API is a big deal
+Colin McDonnell @colinhacks
+published December 11th, 2026
+TypeScript 7.1 is quietly including a feature nobody really saw coming: Content Mappers. It's a true, first-party plugin system built directly into the TypeScript compiler. If you build dev tools of any kind, this is a whole new way to integrate external tools straight into TypeScript projects without LSP hacks or magic.
+The code below compiles using vanilla TypeScript. Yes, you really can import .sql, .toml, and more directly from a .ts. Hover any variable to see its type signature.
+import { function createApp<Props>(rootComponent: DefineComponent<Props>, rootProps?: Props): {
+    mount(selector: string): void;
+}
+createApp } from "vue";
+import const getAuthor: Query<{
+    id: number;
+}, {
+    id: number;
+    name: string;
+    post_count: number;
+}, "maybeOne", "postgres">
+getAuthor from "./get_author.sql";
+import const config: {
+    readonly counter: {
+        readonly label: "Posts";
+        readonly initial: 0;
+    };
+}
+config from "./config.toml";
+import const Counter: DefineComponent<{
+    label: string;
+    initial: number;
+}>
+Counter from "./Counter.vue";
+const author = await const getAuthor: Query<{
+    id: number;
+}, {
+    id: number;
+    name: string;
+    post_count: number;
+}, "maybeOne", "postgres">
+getAuthor.
+Query<{ id: number; }, { id: number; name: string; post_count: number; }, "maybeOne", "postgres">.run(client: unknown, params: {
+    id: number;
+}): Promise<{
+    id: number;
+    name: string;
+    post_count: number;
+} | null>
+run(const db: unknowndb, { id: numberid: 1 });
+createApp<{
+    label: string;
+    initial: number;
+}>(rootComponent: DefineComponent<{
+    label: string;
+    initial: number;
+}>, rootProps?: {
+    label: string;
+    initial: number;
+} | undefined): {
+    ...;
+}
+createApp(
+const Counter: DefineComponent<{
+    label: string;
+    initial: number;
+}>
+Counter, {
+  label: stringlabel: const config: {
+    readonly counter: {
+        readonly label: "Posts";
+        readonly initial: 0;
+    };
+}
+config.
+counter: {
+    readonly label: "Posts";
+    readonly initial: 0;
+}
+counter.label: "Posts"label,
+  initial: numberinitial: const author: {
+    id: number;
+    name: string;
+    post_count: number;
+} | null
+author?.post_count: number | undefinedpost_count ?? const config: {
+    readonly counter: {
+        readonly label: "Posts";
+        readonly initial: 0;
+    };
+}
+config.
+counter: {
+    readonly label: "Posts";
+    readonly initial: 0;
+}
+counter.initial: 0initial,
+});
+When you edit get_author.sql, config.toml, or Counter.vue and save, any .ts file importing it picks up the new types right away without generating .d.ts files on disk or running a background watcher.
+Ten years of workarounds
+For TypeScript's entire life, the compiler has only known .ts, .js, and .json. (Okay fine, plus .tsx, .jsx, .mts, .mjs, .cts, .cjs, .d.ts, .d.mts, .d.cts...you get the idea.)
+Real apps aren't made of those formats alone. They're full of .vue, .svelte, .astro, .mdx, .css, .sql, .graphql, .toml, .yaml, and .env files.
+Since tsc couldn't read any of them, the ecosystem spent a decade building workarounds:
+- Codegen watchers (graphql-codegen, prisma generate, sqlc, typed-css-modules). Run a daemon that spits out .ts or .d.ts files on disk every time you edit a source file, then spend your week dealing with stale outputs, merge conflicts, and CI drift.
+- Wrapper compilers (vue-tsc, svelte-check, astro check). Instead of writing generated files to disk, frontend frameworks monkey-patched tsc in memory and shipped a parallel CLI and editor plugin to check .vue or .svelte files directly. When TypeScript 7 moved to Go, JS monkey-patching stopped working anyway.
+- Rewriting everything in TypeScript. Tagged templates, query builders, ORM DSLs, and typed .env schemas - we kept dragging non-JS formats into .ts files because leaving TypeScript meant losing type checking.
+None of these are great. You either gave up static types, babysat a codegen watcher, or crammed another language into a TypeScript DSL.
+A real plugin system for tsc
+Content Mappers are the real, first-party plugin system for tsc people have been wanting for a decade. (Uh, pay no heed to the fact that a TypeScript plugin API has existed for 9 years...it's for LSPs and no one uses it.)
+With Content Mappers, both tsc and your editor talk to an external executable over JSON-RPC on stdio. There's no magic - you register the package in tsconfig.json:
+{
+  "compilerOptions": { /* ... */ },
+  "contentMappers": [
+    { "package": "reylo" },
+    { "package": "css-modules-content-mapper" }
+  ]
+}
+The package itself declares a command to launch and default file extensions in package.json:
+{
+  "typescript": {
+    "contentMapper": {
+      "exec": ["node", "src/mapper.js"],
+      "extensions": [".sql", ".reylo.yaml", ".reylo.yml"]
+    }
+  }
+}
+When tsc sees an import for a registered extension, it sends the file contents to the mapper process and gets back a virtual TypeScript module. A mapper can also return two extra things that make editing feel native.
+Diagnostics let a mapper surface syntax or domain errors from the source file - a bad column in .sql, a malformed .csv row - as normal tsc errors at the right line and column.
+Span mappings tie ranges in the virtual TypeScript back to positions in the original file, so hover, go-to-definition, and rename work inside non-TS files too. Frameworks like Vue used to maintain a dedicated language server (Volar) and wrapper CLI (vue-tsc) just to pull this off. With span mappings, stock tsc and TypeScript 7's built-in language server handle it directly.
+Because mappers execute external code, CLI runs require --runExternalCode (tsc --noEmit --runExternalCode), and VS Code gates them behind workspace trust. And since the protocol is just JSON-RPC over stdio, a mapper doesn't have to be written in JavaScript - it can shell out to Rust or Go, or talk to a live database.
+Note — Content Mappers only handle type checking (tsc and your editor). TypeScript won't emit JS for mapped files, so you still pair them with a bundler plugin (Vite, webpack, Next.js) or a Node --import loader for runtime.
+Use cases
+The TypeScript team introduced Content Mappers so frontend frameworks like Vue, Svelte, Astro, Ember, and MDX could work with TypeScript 7's Go compiler without parallel *-tsc wrappers. That same mechanism applies to any file format you import into TypeScript.
+Type-safe SQL imports
+Reylo is a Content Mapper that lets you import SQL files with full type information. (Disclosure: I built it.) Write a plain .sql file:
+select u.id, u.name, count(p.id)::int as post_count
+from users u
+left join posts p on p.user_id = u.id
+where u.id = :id::int
+group by u.id
+And import it straight into TypeScript with your database client (here, postgres.js):
+import function postgres(url: string): postgres.Sqlpostgres from "postgres";
+import const getAuthor: Query<{
+    id: number;
+}, {
+    id: number;
+    name: string;
+    post_count: number;
+}, "maybeOne", "postgres">
+getAuthor from "./get_author.sql";
+const const db: postgres.Sqldb = function postgres(url: string): postgres.Sqlpostgres(
+const process: {
+    env: {
+        DATABASE_URL?: string | undefined;
+    };
+}
+process.
+env: {
+    DATABASE_URL?: string | undefined;
+}
+env.DATABASE_URL?: string | undefinedDATABASE_URL!);
+const author = await const getAuthor: Query<{
+    id: number;
+}, {
+    id: number;
+    name: string;
+    post_count: number;
+}, "maybeOne", "postgres">
+getAuthor.
+Query<{ id: number; }, { id: number; name: string; post_count: number; }, "maybeOne", "postgres">.run(client: postgres.Sql, params: {
+    id: number;
+}): Promise<{
+    id: number;
+    name: string;
+    post_count: number;
+} | null>
+run(const db: postgres.Sqldb, { id: numberid: 1 });
+How it works — Reylo's mapper runs a Rust analysis engine against your dev database (Postgres, MySQL, SQLite, or DuckDB) and infers parameter types, column types, nullability, nested JSON shapes, and row cardinality. Rename a column in Postgres or mistype a query in .sql, and tsc flags it immediately. Read more at reylo.dev.
+Typed CSS Modules
+The css-modules-content-mapper package (by Remco Haszing and Brody McKee) replaces the classic declare module "*.module.css" { const s: Record<string, string>; export default s; } hack with real generated types for your class names:
+.button {
+  padding: 8px 16px;
+}
+.primary {
+  background: #ec556a;
+}
+Import it in TypeScript:
+import const styles: {
+    readonly button: string;
+    readonly primary: string;
+}
+styles from "./button.module.css";
+const styles: {
+    readonly button: string;
+    readonly primary: string;
+}
+styles.primary;
+const styles: {
+    readonly button: string;
+    readonly primary: string;
+}
+styles.primry;
+You get autocomplete, go-to-definition back to .module.css, and real type errors on typos - without running a typed-css-modules watcher in the background.
+Typed GraphQL queries
+The @gql.tada/content-mapper package (from gql.tada) lets you write operations in plain .graphql files and import them straight into TypeScript as typed gql.tada documents:
+query Pokemons($limit: Int = 10) {
+  pokemons(limit: $limit) {
+    id
+    name
+  }
+}
+Import the query directly in TypeScript:
+import type { type ResultOf<T> = T extends TadaDocumentNode<infer R, unknown> ? R : neverResultOf, type VariablesOf<T> = T extends TadaDocumentNode<unknown, infer V> ? V : neverVariablesOf } from "gql.tada";
+import { const Pokemons: TadaDocumentNode<{
+    pokemons: Array<{
+        id: string;
+        name: string;
+    }>;
+}, {
+    limit?: number | null | undefined;
+}>
+Pokemons } from "./pokemons.graphql";
+type Data = type ResultOf<T> = T extends TadaDocumentNode<infer R, unknown> ? R : neverResultOf<typeof const Pokemons: TadaDocumentNode<{
+    pokemons: Array<{
+        id: string;
+        name: string;
+    }>;
+}, {
+    limit?: number | null | undefined;
+}>
+Pokemons>;
+type Vars = type VariablesOf<T> = T extends TadaDocumentNode<unknown, infer V> ? V : neverVariablesOf<typeof const Pokemons: TadaDocumentNode<{
+    pokemons: Array<{
+        id: string;
+        name: string;
+    }>;
+}, {
+    limit?: number | null | undefined;
+}>
+Pokemons>;
+Every operation and fragment becomes a named export checked against your GraphQL schema, with GraphQL syntax errors and missing fields reported on the .graphql file itself instead of running a graphql-codegen watcher.
+And a lot more already out there
+People have already built Content Mappers for all kinds of formats (tracked in awesome-content-mappers):
+- Motherload - TOML, YAML, JSONC, CSV, Markdown with typed frontmatter, and .env files
+- @sanity-labs/groq-content-mapper - GROQ queries checked against a Sanity schema
+- proto-mapper - Protocol Buffers as gRPC clients, handlers, and messages
+- json-schema-content-mapper - JSON Schema files imported as TypeScript types
+- interstage - WGSL GPU shaders typed as TypeGPU modules
+- ts-polyglot - functions imported from C, C++, and Rust files via Node-API
+- Workman - a standalone programming language with its own Content Mapper
+- prompt-content-mapper - typed placeholders for Mustache prompt templates
+- content-mapper-auto - has Claude implement a module described in plain English
+Where this goes next
+With coding agents, people are building entire custom toolchains on a whim:
+- Custom programming languages and DSLs
+- Component systems and template formats
+- Query languages, schemas, and config formats
+Getting real TypeScript integration used to be the hardest part of shipping any of those. Content Mappers blow the doors open for experimenting with this stuff - you can invent a new file format on a weekend and plug it straight into tsc and VS Code.
+TypeScript 7.1 is out now (npm install -D typescript). Grab content-mapper-starter if you want tsc plus runtime loaders wired up out of the box, and go build something weird.
+
+====================================================================================================
+
 TypeScript's new Content Mapper API is a big deal
 Unknown
 Unknown Publisher
@@ -269,7 +1383,7 @@ Unknown Publisher
 05:35:00 UTC
 14:35:00 KST
 
-'I'm Resigning from Google DeepMind. We Must Slow AI Development - Now' (theguardian.com) 38
+'I'm Resigning from Google DeepMind. We Must Slow AI Development - Now' (theguardian.com) 96
 			
 		 	
 				A Google DeepMind engineer has resigned over AI safety concerns, after running their interpretability team for three years.  "I don't think the field is on track to solve AI safety or interpretability in time," Neel Nanda posted in a thread on X.com.  "AI is going too fast. We urgently need to slow AI development and speed up safety."
@@ -295,7 +1409,7 @@ Unknown Publisher
 05:35:00 UTC
 14:35:00 KST
 
-'I'm Resigning from Google DeepMind. We Must Slow AI Development - Now' (theguardian.com) 38
+'I'm Resigning from Google DeepMind. We Must Slow AI Development - Now' (theguardian.com) 96
 			
 		 	
 				A Google DeepMind engineer has resigned over AI safety concerns, after running their interpretability team for three years.  "I don't think the field is on track to solve AI safety or interpretability in time," Neel Nanda posted in a thread on X.com.  "AI is going too fast. We urgently need to slow AI development and speed up safety."
@@ -462,7 +1576,7 @@ Unknown Publisher
 03:25:00 UTC
 12:25:00 KST
 
-Microsoft Tops List of 2026's Biggest Outages (sfgate.com) 7
+Microsoft Tops List of 2026's Biggest Outages (sfgate.com) 14
 			
 		 	
 				SFGate reports:
@@ -479,7 +1593,7 @@ Unknown Publisher
 03:25:00 UTC
 12:25:00 KST
 
-Microsoft Tops List of 2026's Biggest Outages (sfgate.com) 7
+Microsoft Tops List of 2026's Biggest Outages (sfgate.com) 14
 			
 		 	
 				SFGate reports:
@@ -499,7 +1613,7 @@ Unknown Publisher
 All models
 DeepSeek V4.1 Flash
 Live
-Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1M context · text, image input
+Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1M context · text input
 Pricing USD per million tokens
 - Input
   $0.0938
@@ -529,7 +1643,7 @@ Unknown Publisher
 All models
 DeepSeek V4.1 Flash
 Live
-Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1M context · text, image input
+Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1M context · text input
 Pricing USD per million tokens
 - Input
   $0.0938
@@ -928,7 +2042,7 @@ Unknown Publisher
 01:10:00 UTC
 10:10:00 KST
 
-Police Officer Used Flock's Cameras 1,000 Times to Track His Estranged Wife and Daughter (yahoo.com) 21
+Police Officer Used Flock's Cameras 1,000 Times to Track His Estranged Wife and Daughter (yahoo.com) 25
 			
 		 	
 				The Los Angeles Times reports:
@@ -945,7 +2059,7 @@ Unknown Publisher
 01:10:00 UTC
 10:10:00 KST
 
-Police Officer Used Flock's Cameras 1,000 Times to Track His Estranged Wife and Daughter (yahoo.com) 21
+Police Officer Used Flock's Cameras 1,000 Times to Track His Estranged Wife and Daughter (yahoo.com) 25
 			
 		 	
 				The Los Angeles Times reports:
@@ -967,7 +2081,6 @@ On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q
 Abstract
 We prove that for every elliptic curve \(E/\mathbb{Q}\) the rank of \(E(\mathbb{Q})\) equals the order of vanishing of \(L(E,s)\) at \(1\). This establishes the rank equality in the Birch and Swinnerton–Dyer Conjecture for elliptic curves over \(\mathbb{Q}\).
 Context readers might want to know
-OpenAI merged a revised version of this paper into its main repository on December 19, 2026 (Pacific time). The original 893-page manuscript has been expanded to 896 pages.
 The Birch and Swinnerton-Dyer conjecture is one of the Clay Mathematics Institute’s seven $1 million Millennium Prize Problems. The rank equality addressed in this paper is precisely the problem posed in Andrew Wiles’s official statement. The stronger formula for the leading coefficient is listed separately as a refinement.
 Formalized in Lean
 From the authors
@@ -988,7 +2101,7 @@ Requesting it again starts a fresh run.
 Similar papers
 Show moreShow less
 Discussion
-11
+13
 openai/math vs. Alpöge the last couple months
 things are about to get really weird i think, props to OpenAI!
 Congratulations to the OpenAI team on this remarkable achievement!
@@ -999,6 +2112,8 @@ This continuity of mathematical discovery across different forms of intelligence
 I wonder what Birch and Swinnerton-Dyer would have asked the computer to do next if it had come with an AI assistant. :p
 wow very cool thanks!
 i was here
+i was here
+Incredible
 i was here
 Great work OpenAI. Absolutely amazing.
 Absolutely amazing. Great work OpenAI.
@@ -1020,7 +2135,6 @@ On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over Q
 Abstract
 We prove that for every elliptic curve \(E/\mathbb{Q}\) the rank of \(E(\mathbb{Q})\) equals the order of vanishing of \(L(E,s)\) at \(1\). This establishes the rank equality in the Birch and Swinnerton–Dyer Conjecture for elliptic curves over \(\mathbb{Q}\).
 Context readers might want to know
-OpenAI merged a revised version of this paper into its main repository on December 19, 2026 (Pacific time). The original 893-page manuscript has been expanded to 896 pages.
 The Birch and Swinnerton-Dyer conjecture is one of the Clay Mathematics Institute’s seven $1 million Millennium Prize Problems. The rank equality addressed in this paper is precisely the problem posed in Andrew Wiles’s official statement. The stronger formula for the leading coefficient is listed separately as a refinement.
 Formalized in Lean
 From the authors
@@ -1041,7 +2155,7 @@ Requesting it again starts a fresh run.
 Similar papers
 Show moreShow less
 Discussion
-11
+13
 openai/math vs. Alpöge the last couple months
 things are about to get really weird i think, props to OpenAI!
 Congratulations to the OpenAI team on this remarkable achievement!
@@ -1052,6 +2166,8 @@ This continuity of mathematical discovery across different forms of intelligence
 I wonder what Birch and Swinnerton-Dyer would have asked the computer to do next if it had come with an AI assistant. :p
 wow very cool thanks!
 i was here
+i was here
+Incredible
 i was here
 Great work OpenAI. Absolutely amazing.
 Absolutely amazing. Great work OpenAI.
@@ -1068,7 +2184,7 @@ Unknown Publisher
 00:10:00 UTC
 09:10:00 KST
 
-Pay $200 To Watch TV Or Risk Going To Court. Welcome To Britain's New Reality (cnn.com) 78
+Pay $200 To Watch TV Or Risk Going To Court. Welcome To Britain's New Reality (cnn.com) 115
 			
 		 	
 				CNN reports:
@@ -1088,7 +2204,7 @@ Unknown Publisher
 00:10:00 UTC
 09:10:00 KST
 
-Pay $200 To Watch TV Or Risk Going To Court. Welcome To Britain's New Reality (cnn.com) 78
+Pay $200 To Watch TV Or Risk Going To Court. Welcome To Britain's New Reality (cnn.com) 115
 			
 		 	
 				CNN reports:
@@ -1216,7 +2332,7 @@ Unknown Publisher
 23:10:00 UTC
 08:10:00 KST
 
-NASA Studies Eleven Radical Concepts Including Space Dry Dock for In-space Welded Construction (behindtheblack.com) 27
+NASA Studies Eleven Radical Concepts Including Space Dry Dock for In-space Welded Construction (behindtheblack.com) 40
 			
 		 	
 				From the space news blog Behind the Black:
@@ -1239,7 +2355,7 @@ Unknown Publisher
 23:10:00 UTC
 08:10:00 KST
 
-NASA Studies Eleven Radical Concepts Including Space Dry Dock for In-space Welded Construction (behindtheblack.com) 27
+NASA Studies Eleven Radical Concepts Including Space Dry Dock for In-space Welded Construction (behindtheblack.com) 40
 			
 		 	
 				From the space news blog Behind the Black:
@@ -1503,7 +2619,7 @@ Unknown Publisher
 21:00:00 UTC
 06:00:00 KST
 
-New Bill Ending Daylight Saving Time Fails In US Senate (usatoday.com) 88
+New Bill Ending Daylight Saving Time Fails In US Senate (usatoday.com) 96
 			
 		 	
 				 USA Today reports:
@@ -1521,7 +2637,7 @@ Unknown Publisher
 21:00:00 UTC
 06:00:00 KST
 
-New Bill Ending Daylight Saving Time Fails In US Senate (usatoday.com) 88
+New Bill Ending Daylight Saving Time Fails In US Senate (usatoday.com) 96
 			
 		 	
 				 USA Today reports:
@@ -2016,7 +3132,7 @@ Unknown Publisher
 20:00:00 UTC
 05:00:00 KST
 
-Microsoft Joins Linux Foundation's Post-Quantum Cryptography Alliance, Speeds Its Own Transition to 2027 (cnbc.com) 17
+Microsoft Joins Linux Foundation's Post-Quantum Cryptography Alliance, Speeds Its Own Transition to 2027 (cnbc.com) 19
 			
 		 	
 				"In 2025, Microsoft said it aimed to ensure Windows, Office and other products were quantum-safe enabled by 2033," remembers CNBC.  "In June of this year, the company said it was accelerating the deadline to 2029."  But now Microsoft "is pushing up its goal to secure products and services against encryption attacks to the end of 2027, as the rapid advancement of AI models puts the foundations of online security at risk."
@@ -2038,7 +3154,7 @@ Unknown Publisher
 20:00:00 UTC
 05:00:00 KST
 
-Microsoft Joins Linux Foundation's Post-Quantum Cryptography Alliance, Speeds Its Own Transition to 2027 (cnbc.com) 17
+Microsoft Joins Linux Foundation's Post-Quantum Cryptography Alliance, Speeds Its Own Transition to 2027 (cnbc.com) 19
 			
 		 	
 				"In 2025, Microsoft said it aimed to ensure Windows, Office and other products were quantum-safe enabled by 2033," remembers CNBC.  "In June of this year, the company said it was accelerating the deadline to 2029."  But now Microsoft "is pushing up its goal to secure products and services against encryption attacks to the end of 2027, as the rapid advancement of AI models puts the foundations of online security at risk."
@@ -2060,73 +3176,7 @@ Unknown Publisher
 19:26:41 UTC
 04:26:41 KST
 
-By Joshua Vaughn, pennlive.com
-Flock cameras and other automated license plate readers have become ubiquitous across Pennsylvania, with some estimates placing more than 4,000 in the state.
-The state legislature has yet to directly regulate the technology, while some legal experts say the cameras and databases created with them are likely illegal under Pennsylvania law.
-That’s because a longstanding Pennsylvania statute bars police from collecting “intelligence information” into databases without reasonable suspicion of a crime.
-Bradon Toomey, a criminal defense attorney running for Cumberland County district attorney, said it doesn’t matter that police already have the technology — to him, the law seems clear.
-“It is my position that building databases of intelligence on law-abiding citizens is illegal, and I will do my part to end mass spying on our community,” Toomey wrote on his campaign website.
-His platform for district attorney includes not prosecuting cases that use automated license plate reader information as evidence.
-“Law enforcement agencies who are engaged in mass intelligence gathering of citizens through [automated license plate reader] systems without any suspicion of crime are likely violating the laws of the Commonwealth,” he said. “Every criminal charge that relies upon this information could be at risk of being defeated if challenged in court.”
-More than a dozen police departments in Cumberland and Dauphin counties, including Harrisburg, Lower Paxton Township, Silver Spring Township and Derry Township, have the technology, which they say is an effective tool to fight crime.
-Nearly every time someone drives through one of these municipalities, their license plate is photographed, information about their movements is collected and the data is placed into a searchable police database.
-Data is stored for anywhere from a few days to several months.
-Automated license plate readers in Lower Paxton Township, for example, collect information at a rate of three-and-a-half new records every second and the township holds that information for 91 days.
-This equates to roughly 300,000 new records every day and more than 27 million records in the township’s database at any given time, according to a PennLive analysis of license plate reader locations and PennDOT average daily traffic.
-Those images and the data collected by the cameras weave together an intimate look at the comings and goings of people traveling around the township.
-“Your location information is incredibly sensitive information about you,” said Lisa Femia, a senior staff attorney with the Electronic Frontier Foundation, a national nonprofit organization focused on defending privacy and free expression. “It can show driving patterns over time that show where you work, where you live and where your kids go to school.”
-Which Lehigh Valley municipalities have contracts with Flock Safety? We found out
-Pennsylvania restricts mass information gathering
-In 1990, with the advent of the internet, the Pennsylvania legislature revised the state’s Criminal History Record Information Act, better known as CHRIA, created in the late 1970s. The law largely puts restrictions on when and how police can release information about crimes and investigations.
-The 1990 amendment put restrictions on what information police could collect for the first time.
-The amendment requires police to have reasonable suspicion of criminal activity before placing any intelligence information into a database, and that the criminal activity has to rise to the level of a misdemeanor or felony.
-The debate around the amendment largely focused on the reputational harm that could come from someone having their name and information in a database about criminal activity.
-One of the bill’s prime sponsors, Senator H. Craig Lewis, D-Bucks County, noted that the amendment was meant to balance the need for police to collect information and the rights of Pennsylvania citizens.
-“What is intended across all provisions of this bill is to try to minimize the possibility that information will cavalierly be put into a system and then, with the same cavalier attitude, just communicate it across the Commonwealth or around the world,” Lewis said during floor debate on June 16, 1990.
-Lewis and other sponsors of the bill repeatedly stated that police were required to have reasonable suspicion of a felony or misdemeanor before putting information in a database, and that it was a new restriction on police aimed at reining in what information they could collect.
-“The purpose of the statute pretty clearly is to protect individuals against the mass collection of intelligence information about them,” Femia said. “I do think [automated license plate readers], and the mass surveillance that is made possible by [automated license plate readers] directly goes to the concerns behind the statute.”
-Intelligence information
-Whether automated license plate readers are against the law could depend on the definition of two words.
-It would come down to the courts deciding if information collected by them is “intelligence information,” said Peter Ormerod, an associate law professor at Villanova University who has studied public surveillance for over a decade.
-State law broadly defines intelligence information as details about a person’s “habits,” “practices” and “characteristics” that are “compiled in an effort to anticipate, prevent, monitor, investigate or prosecute criminal activity.”
-Cumberland County District Attorney Sean McCormack said automated license plate readers are a tool for law enforcement to help solve crimes “from murders to car thefts and are critical to police to locate missing children and endangered adults.”
-But the technology goes beyond just an investigative tool, Femia said, by creating a networked system that is constantly collecting information about every vehicle that crosses in front of the cameras.
-Adding to the claim the cameras are collecting intelligence information, Lower Paxton Township argued exactly that when denying PennLive’s request for images and data about a reporter’s vehicle traveling through the township.
-The township said it could not provide the records because it is “intelligence information” barred from release under CHRIA.
-Police also classify nearly all queries of its automated licenses plate reader database by township officers as “intelligence” searches, according to an official audit log obtained from Lower Paxton Township by PennLive through a Right to Know request.
-Officers conducted nearly 20,000 “intelligence” searches of the database between July 1, 2025 and July 30, 2026, according to the audit report.
-PennLive asked Lower Paxton Township to explain why its system does not violate CHRIA. An official acknowledged they had received that email request but did not respond to the questions.
-Ormerod said there is a real chance “that this is intelligence information.”
-McCormack did not respond when asked if he had considered the legality of automated license plate readers under CHRIA prior to PennLive’s questions.
-He said he was in support of the technology noting that there haven’t been any court decision saying automated license plate readers are illegal.
-PennLive found no legal challenges to the cameras under CHRIA to provide legal guidance either way.
-However, the law gives broad standing to the state Attorney General or “any individual or agency” to seek an injunction if they feel a police department is violating the law.
-This means any resident who lives in, or drives through, an area with automated license plate readers could file a lawsuit to challenge their legality.
-PennLive reached out to the state Attorney General’s Office, which has oversight of CHRIA compliance.
-The email request included the statute at issue and asked the AGs office to provide comment, given its role in enforcing CHRIA.
-“We do not have legal analysis/opinion to offer here,” a spokesperson wrote back.
-A clear violation of privacy
-The 1990 amendment also includes a provision that explicitly bans collecting information on a person’s participation in protests, as well as political, union and religious activities.
-But PennLive identified nearly 20 places of worship with more than 100 cameras within two miles using open-sourced data from DeFlock, a crowd-sourced database of automated license plate reader locations across the United States.
-One church in Pittsburgh has more than 140 automated license plate readers and surveillance cameras within two miles of the property. Several of those cameras were on the same block as the church and collect information on parishioners every time they go to worship.
-Whether or not the police in Pittsburgh are actively tracking the church’s parishioners, the network of cameras is collecting information about them every time they go to worship.
-“When the government tracks everyone’s movement ‘just in case,’ they have the law backwards,” Toomey said. “Driving to work or church is not reasonable suspicion of criminal activity.”
-Former Democratic Senator Vince Fumo, who participated in the debate on the 1990 amendment, said automated license plate readers constitute a clear violation of privacy. He voted against the amendment because he wanted even stronger protections.
-“I don’t believe that the government should have the information it has and it continues to accumulate,” Fumo said. “This is out of control. You cannot walk down any street in America without being recorded.”
-This creates an “effortless collection,” Femia said, that over time can reveal people’s patterns and be abused.
-The Institute of Justice compiled a database of more than 100 known instances where police officers misused automated license plate reader data, most of which were times the data was used to stalk a former romantic partner.
-This includes an officer in Westmoreland County who used the data to stalk his estranged wife and family members, as well as a Milwaukee police officer who used automated license plate reader data more than 180 times in two months to track his romantic partner.
-McCormack said he supports creating guidelines and policies that provide guardrails on automated license plate readers to help prevent their misuse.
-“The precedent has been set to allow critical crime-solving tools for law enforcement while balancing everyone’s personal privacy,” he said.
-Tech moves faster than the law
-Femia said it’s not uncommon to see technology move faster than the courts have time to weigh in.
-Technology is developed quickly and then rolled out to law enforcement agencies, while courts and legislatures are much slower and methodical, she said.
-The legislative process is time consuming and courts are rarely forward looking.
-The ‘move fast and break things’ attitude of the tech industry is a feature, not a bug, which allows potentially unlawful practices to take root, according to Femia.
-“Once you get this technology in place, it makes it harder to remove it, and easier to say ‘let’s renew it,’” she said. “Let’s keep it going.”
-But, Femia added, “We’re hoping pushback now starts to address some of those problems.”
-Editor’s note: This article was produced in partnership with Penn State University.
-©2026 Advance Local Media LLC. Visit pennlive.com. Distributed by Tribune Content Agency, LLC.
+News Crime and Public Safety Get the Flock out? License plate cameras appear to violate Pa. law against surveillance Share this: Share on Facebook (Opens in new window) Facebook Share on X (Opens in new window) X A Flock Safety automatic license plate reader at the intersection of Front Street and Linglestown Road in Susquehanna Township. August 28, 2026. Dan Gleiter | dgleiter@pennlive.com (DAN GLEITER/pennlive.com/TNS) By Tribune News Service | Tribune News Service PUBLISHED: December 17, 2026 at 8:00 AM EST Getting your Trinity Audio player ready... Flock cameras and other automated license plate readers have become ubiquitous across Pennsylvania, with some estimates placing more than 4,000 in the state. Share this: Share on Facebook (Opens in new window) Facebook Share on X (Opens in new window) X
 
 ====================================================================================================
 
@@ -2137,73 +3187,7 @@ Unknown Publisher
 19:26:41 UTC
 04:26:41 KST
 
-By Joshua Vaughn, pennlive.com
-Flock cameras and other automated license plate readers have become ubiquitous across Pennsylvania, with some estimates placing more than 4,000 in the state.
-The state legislature has yet to directly regulate the technology, while some legal experts say the cameras and databases created with them are likely illegal under Pennsylvania law.
-That’s because a longstanding Pennsylvania statute bars police from collecting “intelligence information” into databases without reasonable suspicion of a crime.
-Bradon Toomey, a criminal defense attorney running for Cumberland County district attorney, said it doesn’t matter that police already have the technology — to him, the law seems clear.
-“It is my position that building databases of intelligence on law-abiding citizens is illegal, and I will do my part to end mass spying on our community,” Toomey wrote on his campaign website.
-His platform for district attorney includes not prosecuting cases that use automated license plate reader information as evidence.
-“Law enforcement agencies who are engaged in mass intelligence gathering of citizens through [automated license plate reader] systems without any suspicion of crime are likely violating the laws of the Commonwealth,” he said. “Every criminal charge that relies upon this information could be at risk of being defeated if challenged in court.”
-More than a dozen police departments in Cumberland and Dauphin counties, including Harrisburg, Lower Paxton Township, Silver Spring Township and Derry Township, have the technology, which they say is an effective tool to fight crime.
-Nearly every time someone drives through one of these municipalities, their license plate is photographed, information about their movements is collected and the data is placed into a searchable police database.
-Data is stored for anywhere from a few days to several months.
-Automated license plate readers in Lower Paxton Township, for example, collect information at a rate of three-and-a-half new records every second and the township holds that information for 91 days.
-This equates to roughly 300,000 new records every day and more than 27 million records in the township’s database at any given time, according to a PennLive analysis of license plate reader locations and PennDOT average daily traffic.
-Those images and the data collected by the cameras weave together an intimate look at the comings and goings of people traveling around the township.
-“Your location information is incredibly sensitive information about you,” said Lisa Femia, a senior staff attorney with the Electronic Frontier Foundation, a national nonprofit organization focused on defending privacy and free expression. “It can show driving patterns over time that show where you work, where you live and where your kids go to school.”
-Which Lehigh Valley municipalities have contracts with Flock Safety? We found out
-Pennsylvania restricts mass information gathering
-In 1990, with the advent of the internet, the Pennsylvania legislature revised the state’s Criminal History Record Information Act, better known as CHRIA, created in the late 1970s. The law largely puts restrictions on when and how police can release information about crimes and investigations.
-The 1990 amendment put restrictions on what information police could collect for the first time.
-The amendment requires police to have reasonable suspicion of criminal activity before placing any intelligence information into a database, and that the criminal activity has to rise to the level of a misdemeanor or felony.
-The debate around the amendment largely focused on the reputational harm that could come from someone having their name and information in a database about criminal activity.
-One of the bill’s prime sponsors, Senator H. Craig Lewis, D-Bucks County, noted that the amendment was meant to balance the need for police to collect information and the rights of Pennsylvania citizens.
-“What is intended across all provisions of this bill is to try to minimize the possibility that information will cavalierly be put into a system and then, with the same cavalier attitude, just communicate it across the Commonwealth or around the world,” Lewis said during floor debate on June 16, 1990.
-Lewis and other sponsors of the bill repeatedly stated that police were required to have reasonable suspicion of a felony or misdemeanor before putting information in a database, and that it was a new restriction on police aimed at reining in what information they could collect.
-“The purpose of the statute pretty clearly is to protect individuals against the mass collection of intelligence information about them,” Femia said. “I do think [automated license plate readers], and the mass surveillance that is made possible by [automated license plate readers] directly goes to the concerns behind the statute.”
-Intelligence information
-Whether automated license plate readers are against the law could depend on the definition of two words.
-It would come down to the courts deciding if information collected by them is “intelligence information,” said Peter Ormerod, an associate law professor at Villanova University who has studied public surveillance for over a decade.
-State law broadly defines intelligence information as details about a person’s “habits,” “practices” and “characteristics” that are “compiled in an effort to anticipate, prevent, monitor, investigate or prosecute criminal activity.”
-Cumberland County District Attorney Sean McCormack said automated license plate readers are a tool for law enforcement to help solve crimes “from murders to car thefts and are critical to police to locate missing children and endangered adults.”
-But the technology goes beyond just an investigative tool, Femia said, by creating a networked system that is constantly collecting information about every vehicle that crosses in front of the cameras.
-Adding to the claim the cameras are collecting intelligence information, Lower Paxton Township argued exactly that when denying PennLive’s request for images and data about a reporter’s vehicle traveling through the township.
-The township said it could not provide the records because it is “intelligence information” barred from release under CHRIA.
-Police also classify nearly all queries of its automated licenses plate reader database by township officers as “intelligence” searches, according to an official audit log obtained from Lower Paxton Township by PennLive through a Right to Know request.
-Officers conducted nearly 20,000 “intelligence” searches of the database between July 1, 2025 and July 30, 2026, according to the audit report.
-PennLive asked Lower Paxton Township to explain why its system does not violate CHRIA. An official acknowledged they had received that email request but did not respond to the questions.
-Ormerod said there is a real chance “that this is intelligence information.”
-McCormack did not respond when asked if he had considered the legality of automated license plate readers under CHRIA prior to PennLive’s questions.
-He said he was in support of the technology noting that there haven’t been any court decision saying automated license plate readers are illegal.
-PennLive found no legal challenges to the cameras under CHRIA to provide legal guidance either way.
-However, the law gives broad standing to the state Attorney General or “any individual or agency” to seek an injunction if they feel a police department is violating the law.
-This means any resident who lives in, or drives through, an area with automated license plate readers could file a lawsuit to challenge their legality.
-PennLive reached out to the state Attorney General’s Office, which has oversight of CHRIA compliance.
-The email request included the statute at issue and asked the AGs office to provide comment, given its role in enforcing CHRIA.
-“We do not have legal analysis/opinion to offer here,” a spokesperson wrote back.
-A clear violation of privacy
-The 1990 amendment also includes a provision that explicitly bans collecting information on a person’s participation in protests, as well as political, union and religious activities.
-But PennLive identified nearly 20 places of worship with more than 100 cameras within two miles using open-sourced data from DeFlock, a crowd-sourced database of automated license plate reader locations across the United States.
-One church in Pittsburgh has more than 140 automated license plate readers and surveillance cameras within two miles of the property. Several of those cameras were on the same block as the church and collect information on parishioners every time they go to worship.
-Whether or not the police in Pittsburgh are actively tracking the church’s parishioners, the network of cameras is collecting information about them every time they go to worship.
-“When the government tracks everyone’s movement ‘just in case,’ they have the law backwards,” Toomey said. “Driving to work or church is not reasonable suspicion of criminal activity.”
-Former Democratic Senator Vince Fumo, who participated in the debate on the 1990 amendment, said automated license plate readers constitute a clear violation of privacy. He voted against the amendment because he wanted even stronger protections.
-“I don’t believe that the government should have the information it has and it continues to accumulate,” Fumo said. “This is out of control. You cannot walk down any street in America without being recorded.”
-This creates an “effortless collection,” Femia said, that over time can reveal people’s patterns and be abused.
-The Institute of Justice compiled a database of more than 100 known instances where police officers misused automated license plate reader data, most of which were times the data was used to stalk a former romantic partner.
-This includes an officer in Westmoreland County who used the data to stalk his estranged wife and family members, as well as a Milwaukee police officer who used automated license plate reader data more than 180 times in two months to track his romantic partner.
-McCormack said he supports creating guidelines and policies that provide guardrails on automated license plate readers to help prevent their misuse.
-“The precedent has been set to allow critical crime-solving tools for law enforcement while balancing everyone’s personal privacy,” he said.
-Tech moves faster than the law
-Femia said it’s not uncommon to see technology move faster than the courts have time to weigh in.
-Technology is developed quickly and then rolled out to law enforcement agencies, while courts and legislatures are much slower and methodical, she said.
-The legislative process is time consuming and courts are rarely forward looking.
-The ‘move fast and break things’ attitude of the tech industry is a feature, not a bug, which allows potentially unlawful practices to take root, according to Femia.
-“Once you get this technology in place, it makes it harder to remove it, and easier to say ‘let’s renew it,’” she said. “Let’s keep it going.”
-But, Femia added, “We’re hoping pushback now starts to address some of those problems.”
-Editor’s note: This article was produced in partnership with Penn State University.
-©2026 Advance Local Media LLC. Visit pennlive.com. Distributed by Tribune Content Agency, LLC.
+News Crime and Public Safety Get the Flock out? License plate cameras appear to violate Pa. law against surveillance Share this: Share on Facebook (Opens in new window) Facebook Share on X (Opens in new window) X A Flock Safety automatic license plate reader at the intersection of Front Street and Linglestown Road in Susquehanna Township. August 28, 2026. Dan Gleiter | dgleiter@pennlive.com (DAN GLEITER/pennlive.com/TNS) By Tribune News Service | Tribune News Service PUBLISHED: December 17, 2026 at 8:00 AM EST Getting your Trinity Audio player ready... Flock cameras and other automated license plate readers have become ubiquitous across Pennsylvania, with some estimates placing more than 4,000 in the state. Share this: Share on Facebook (Opens in new window) Facebook Share on X (Opens in new window) X
 
 ====================================================================================================
 
@@ -2248,7 +3232,7 @@ Unknown Publisher
 19:00:00 UTC
 04:00:00 KST
 
-China Cancels 'Dune: Part Three' Preview Screenings Over Costume Designer's Remarks (hollywoodreporter.com) 54
+China Cancels 'Dune: Part Three' Preview Screenings Over Costume Designer's Remarks (hollywoodreporter.com) 56
 			
 		 	
 				While Dune: Part Three opened Friday, Chinese film regulators "have abruptly canceled a series of special preview screenings..." writes The Hollywood Reporter, "throwing the film's Dec. 31 theatrical release in the country into doubt..." 
@@ -2277,7 +3261,7 @@ Unknown Publisher
 19:00:00 UTC
 04:00:00 KST
 
-China Cancels 'Dune: Part Three' Preview Screenings Over Costume Designer's Remarks (hollywoodreporter.com) 54
+China Cancels 'Dune: Part Three' Preview Screenings Over Costume Designer's Remarks (hollywoodreporter.com) 56
 			
 		 	
 				While Dune: Part Three opened Friday, Chinese film regulators "have abruptly canceled a series of special preview screenings..." writes The Hollywood Reporter, "throwing the film's Dec. 31 theatrical release in the country into doubt..." 
@@ -2295,9 +3279,6 @@ Unknown Publisher
 18:52:36 UTC
 03:52:36 KST
 
-Terms
-Privacy
-More
 About
 Press
 Copyright
@@ -2305,10 +3286,13 @@ Contact us
 Creators
 Advertise
 Developers
+Terms
+Privacy
 Policy & Safety
 How YouTube works
 Test new features
 NFL Sunday Ticket
+© 2026 Google LLC
 
 ====================================================================================================
 
@@ -2491,7 +3475,7 @@ Unknown Publisher
 18:00:00 UTC
 03:00:00 KST
 
-Expanding Its Speedy Drone Delivery Service, Amazon Partners With Zipline (axios.com) 12
+Expanding Its Speedy Drone Delivery Service, Amazon Partners With Zipline (axios.com) 13
 			
 		 	
 				In August Amazon projected it would make 1 million drone deliveries in nearly 500 cities by the end of 2026, CNBC reported:
@@ -2513,7 +3497,7 @@ Unknown Publisher
 18:00:00 UTC
 03:00:00 KST
 
-Expanding Its Speedy Drone Delivery Service, Amazon Partners With Zipline (axios.com) 12
+Expanding Its Speedy Drone Delivery Service, Amazon Partners With Zipline (axios.com) 13
 			
 		 	
 				In August Amazon projected it would make 1 million drone deliveries in nearly 500 cities by the end of 2026, CNBC reported:
@@ -4049,9 +5033,6 @@ Unknown Publisher
 16:00:25 UTC
 01:00:25 KST
 
-Terms
-Privacy
-More
 About
 Press
 Copyright
@@ -4059,10 +5040,13 @@ Contact us
 Creators
 Advertise
 Developers
+Terms
+Privacy
 Policy & Safety
 How YouTube works
 Test new features
 NFL Sunday Ticket
+© 2026 Google LLC
 
 ====================================================================================================
 
@@ -4073,7 +5057,7 @@ Unknown Publisher
 16:00:00 UTC
 01:00:00 KST
 
-If AI Takes All the Jobs, What Will People Do All Day? 166
+If AI Takes All the Jobs, What Will People Do All Day? 168
 			
 		 	
 				An anonymous reader quotes a report from The Economist:  Many people in Silicon Valley see an upside to mass unemployment. As AI advances and eventually fuses with robotics, jobs from lawyer to farmer could disappear. But "full unemployment" might not be so bad -- assuming that no AI emerges which likes killing humans as much as it likes killing jobs. It could be the point at which human flourishing truly begins. [...] All this sounds great. But it raises a deeper question. With all their material desires met, what on earth would people do all day? This question nagged intellectuals long before artificial intelligence came along. In 1930 John Maynard Keynes, a British economist, imagined what would happen by 2030 (PDF), when he reckoned that people would no longer need to work to meet their material needs. At that point mankind would face what he called its "permanent problem": how to "live wisely and agreeably and well." In "Deep Utopia," a book published in 2024, Nick Bostrom, a philosopher, updates Keynes's thoughts. In a "solved world," in which AI and robotics mean that human effort is no longer needed for any practical purpose, the challenge for humanity "is not technological but philosophical and spiritual."
@@ -4100,7 +5084,7 @@ Unknown Publisher
 16:00:00 UTC
 01:00:00 KST
 
-If AI Takes All the Jobs, What Will People Do All Day? 166
+If AI Takes All the Jobs, What Will People Do All Day? 168
 			
 		 	
 				An anonymous reader quotes a report from The Economist:  Many people in Silicon Valley see an upside to mass unemployment. As AI advances and eventually fuses with robotics, jobs from lawyer to farmer could disappear. But "full unemployment" might not be so bad -- assuming that no AI emerges which likes killing humans as much as it likes killing jobs. It could be the point at which human flourishing truly begins. [...] All this sounds great. But it raises a deeper question. With all their material desires met, what on earth would people do all day? This question nagged intellectuals long before artificial intelligence came along. In 1930 John Maynard Keynes, a British economist, imagined what would happen by 2030 (PDF), when he reckoned that people would no longer need to work to meet their material needs. At that point mankind would face what he called its "permanent problem": how to "live wisely and agreeably and well." In "Deep Utopia," a book published in 2024, Nick Bostrom, a philosopher, updates Keynes's thoughts. In a "solved world," in which AI and robotics mean that human effort is no longer needed for any practical purpose, the challenge for humanity "is not technological but philosophical and spiritual."
@@ -4314,796 +5298,6 @@ Unknown Publisher
 00:00:00 KST
 
 Chorizo Bolognese
-
-====================================================================================================
-
-FUTO
-Unknown
-Unknown Publisher
-2026-12-19
-14:47:19 UTC
-23:47:19 KST
-
-What FUTO does differently
-What we're up to
-Oct 13, 2026
-Pareto Frontier Speech Recognition for CPU, Mobile and Edge
-Automatic speech recognition (ASR / speech to text) has become a ubiquitous method of interfacing with phones and computers. Currently, there are many high quality models to choose from, such as...
-Lee Miller
-Jun 23, 2026
-KASROZ: An Optimal Keyboard for Swipe
-Why not QWERTY? QWERTY was designed in the 1800s for two-handed mechanical typewriters. As a layout, the key optimization places common bigrams on opposing levers so adjacent strikes wouldn't jam....
-Lee Miller
-Apr 15, 2025
-Shifting Perspectives on Purchasing Open Source Software
-At FUTO, we want to make open-source software development sustainable. We believe that developers should be paid for their time and energy spent on their projects, and have the legal ability to...
-Joe Occhionero
-
-====================================================================================================
-
-What code looks like when you're blind
-Unknown
-Unknown Publisher
-2026-12-19
-14:10:05 UTC
-23:10:05 KST
-
-What code looks like when you're blind
-Someone on Lobsters suggested I write a post about my programming setup, in the thread about how I rewrote Paperback in Rust. I'm completely blind, and I suspect they were expecting something a little more interesting than Notepad2 and a command prompt.
-I got as far as explaining how I have my screen reader configured before it occurred to me that I'd spent a fair bit of time thinking about what code sounds like and very little thinking about what it looks like. Which is a shame, because it turns out I have some fairly strong opinions about what it looks like for someone who's never seen a line of it.
-What I hear
-Here's a line of C++ from that post.
-data->doc = doc.get();
-On Windows I use NVDA with a speech synthesizer called Eloquence, at about 910 words a minute and a pitch of 55, a little lower than most people seem to like it. On the Mac I use VoiceOver with Alex at God knows what rate, but it sounds about the same to me.
-NVDA has a setting for how much punctuation you want it to read. You can also go in and change the level at which it'll read an individual symbol, and what it'll say when it encounters one. This is the part where I suspect a few of the blind programmers reading this are going to think I'm nuts. I have mine set to "some", with one concession to the fact that I write software for a living. I've told it to read braces.
-Take the get() in that line of C++. I know doc is a std::unique_ptr, I know get is a method, and I've called the damn thing often enough that I don't need to hear "left paren right paren" to know how to spell it. My brain fills in the punctuation automagically as I'm reading. If I want to find out what I actually typed, which occasionally bears some resemblance to what I meant to type, I can arrow through it a character at a time.
-Hearing indentation
-There's one bit of formatting I do want to hear, and I want to hear it on pretty much every line. Take this extremely useful Rust program that prints the even numbers from 0 through 8.
-fn main() {
-    for i in 0..10 {
-        if i % 2 == 0 {
-            println!("{i}");
-        }
-    }
-}
-As I arrow down through that, NVDA reads each line and plays a tone whose pitch depends on how far indented the line is. The println! gets the highest pitch, and the closing braces walk back down through the same pitches I heard on the way up. The tone plays while NVDA's speaking the line, which is a fairly important detail if you'd like this to sound even remotely pleasant.
-A few people asked what all of this actually sounds like, so here's a couple of minutes of me going through an fmt::Debug impl in libhlp, at two different speech rates, and explaining a couple of things along the way:
-If the player doesn't work for you, you can download the recording instead.
-What I see
-If I stop and picture doc.get() in my head, it's in braille. I do the same thing with math. You can read me an equation over the phone and I'll sit there working it out in braille in my head, despite neither of us having touched a piece of braille in the process.
-For the braille nerds among you, it's six-dot braille, mostly English Braille, American Edition (EBAE) and Nemeth, with Unified English Braille (UEB) parentheses, square brackets, and braces. For everyone else, I should probably explain how I managed to need three braille codes to call a function that takes no arguments.
-A braille cell has two columns of three dots each. Any given dot can be raised or flat, so we have 64 possible combinations to play with, assuming we're feeling generous and counting the one where we haven't bothered to raise any of them. That's a space.
-Let's say we'd like to represent the uppercase and lowercase letters of the English alphabet and the digits 0 through 9. That's 62. Throw in the space and we've got one left. I'm going to use it for a semicolon, since I'd like to finish that line of C++ at some point.
-Fortunately, nobody put me in charge of designing English braille. In actual English braille, a lowercase a is a single dot in the upper left corner of the cell. Put a dot in the bottom right corner of the cell before it and you've got a capital A. Put a numeric indicator before the lowercase a instead and you've got the number 1. The same trick works for b through j, giving you 2 through 9 and 0.
-The numeric indicator puts you in what's called numeric mode, so you only need one of them to write an entire number. 123 is ⠼⠁⠃⠉, or a numeric indicator followed by the letters abc. This does raise the slightly inconvenient question of how you're supposed to write 1abc. The answer is ⠼⠁⠰⠁⠃⠉. That extra ⠰ is a grade 1 indicator, which in this case gets us back out of numeric mode. (EBAE calls the same cell a letter sign.) You don't need one to write 1xyz, since we've conveniently run out of digits by the time we get to x.
-Nemeth, a braille code for mathematics and science, uses the same basic patterns for its digits, but shifted down a row. These are generally referred to as dropped numbers. So where a 1 in UEB is dot 1, a 1 in Nemeth is dot 2, which also happens to be a comma in literary braille. Context is doing a fair bit of heavy lifting here.
-I always picture numbers in code as dropped numbers. The operators are all Nemeth as well. A plus sign is ⠬, dots 346, a minus sign is ⠤, dots 36, and an equals sign is ⠨⠅, dots 46 followed by dots 13. This is all perfectly reasonable so far, given that Nemeth is how I learned math.
-Then we get to the brackets.
-In EBAE, the old American literary braille code, the opening and closing parentheses are both ⠶, dots 2356. UEB has distinct opening and closing parentheses, ⠐⠣ and ⠐⠜. Square brackets are ⠨⠣ and ⠨⠜, and braces are ⠸⠣ and ⠸⠜. The first cell tells you what kind of bracket you're dealing with, and the second tells you which direction it's facing.
-I quite like that system. Apparently enough to have adopted it independently of most of the rest of UEB.
-So if I'm thinking about something as mundane as array[i + 1], the square brackets are UEB, the plus sign is Nemeth, and the 1 is a dropped number. I don't consciously translate any of this, any more than I imagine a sighted programmer has to stop and decide what font to think in.
-There's also eight-dot computer braille, which gives you 256 possible combinations and makes it quite easy to have a one-to-one mapping between ASCII characters and braille cells. Given that I spend a good chunk of my waking life writing software, you'd think that'd be what I picture in my head. I suspect the explanation is simply that I learned to read and write braille as a little kid, long before I had any particularly pressing need to represent all 95 printable ASCII characters.
-I've spent a fairly ridiculous amount of time lately working on MathBridge, a library that, among other things, translates math into Nemeth and UEB. I have several hundred test cases for the two of them. If somebody opened an issue tomorrow with a sample of the braille I use in my head, the first thing I'd ask them is what the hell they had their translator set to.
-Actually getting some work done
-I've used Notepad2 on Windows for about as long as I've been writing code. On the Mac I used TextMate for years and eventually switched to CotEditor. I don't use autocomplete, and as you can probably imagine, I'm not terribly picky about my syntax highlighting.
-I use xplorer² as my file manager on Windows, and ripgrep to find things. If I wanted to find the function that line of C++ came from, for instance, I'd check out an old copy of Paperback and run
-rg -n 'main_window::open_document'
-That gets me a filename and a line number. I open the file in Notepad2, hit Ctrl+G, and type in the line number. To find the call sites, I leave off the class name and search for just the function name.
-rg -n open_document
-In the case of data->doc = doc.get();, I'd saved a pointer to the document in a tab that was going to stick around until somebody closed it. The unique_ptr that owned the document was a local variable, so the document stuck around until the end of open_document.
-I've given NVDA explicit instructions to read braces to me. It told me, out loud, exactly where the document was going to be freed, and I went ahead and shipped it anyway.
-
-====================================================================================================
-
-What code looks like when you're blind
-Unknown
-Unknown Publisher
-2026-12-19
-14:10:05 UTC
-23:10:05 KST
-
-What code looks like when you're blind
-Someone on Lobsters suggested I write a post about my programming setup, in the thread about how I rewrote Paperback in Rust. I'm completely blind, and I suspect they were expecting something a little more interesting than Notepad2 and a command prompt.
-I got as far as explaining how I have my screen reader configured before it occurred to me that I'd spent a fair bit of time thinking about what code sounds like and very little thinking about what it looks like. Which is a shame, because it turns out I have some fairly strong opinions about what it looks like for someone who's never seen a line of it.
-What I hear
-Here's a line of C++ from that post.
-data->doc = doc.get();
-On Windows I use NVDA with a speech synthesizer called Eloquence, at about 910 words a minute and a pitch of 55, a little lower than most people seem to like it. On the Mac I use VoiceOver with Alex at God knows what rate, but it sounds about the same to me.
-NVDA has a setting for how much punctuation you want it to read. You can also go in and change the level at which it'll read an individual symbol, and what it'll say when it encounters one. This is the part where I suspect a few of the blind programmers reading this are going to think I'm nuts. I have mine set to "some", with one concession to the fact that I write software for a living. I've told it to read braces.
-Take the get() in that line of C++. I know doc is a std::unique_ptr, I know get is a method, and I've called the damn thing often enough that I don't need to hear "left paren right paren" to know how to spell it. My brain fills in the punctuation automagically as I'm reading. If I want to find out what I actually typed, which occasionally bears some resemblance to what I meant to type, I can arrow through it a character at a time.
-Hearing indentation
-There's one bit of formatting I do want to hear, and I want to hear it on pretty much every line. Take this extremely useful Rust program that prints the even numbers from 0 through 8.
-fn main() {
-    for i in 0..10 {
-        if i % 2 == 0 {
-            println!("{i}");
-        }
-    }
-}
-As I arrow down through that, NVDA reads each line and plays a tone whose pitch depends on how far indented the line is. The println! gets the highest pitch, and the closing braces walk back down through the same pitches I heard on the way up. The tone plays while NVDA's speaking the line, which is a fairly important detail if you'd like this to sound even remotely pleasant.
-A few people asked what all of this actually sounds like, so here's a couple of minutes of me going through an fmt::Debug impl in libhlp, at two different speech rates, and explaining a couple of things along the way:
-If the player doesn't work for you, you can download the recording instead.
-What I see
-If I stop and picture doc.get() in my head, it's in braille. I do the same thing with math. You can read me an equation over the phone and I'll sit there working it out in braille in my head, despite neither of us having touched a piece of braille in the process.
-For the braille nerds among you, it's six-dot braille, mostly English Braille, American Edition (EBAE) and Nemeth, with Unified English Braille (UEB) parentheses, square brackets, and braces. For everyone else, I should probably explain how I managed to need three braille codes to call a function that takes no arguments.
-A braille cell has two columns of three dots each. Any given dot can be raised or flat, so we have 64 possible combinations to play with, assuming we're feeling generous and counting the one where we haven't bothered to raise any of them. That's a space.
-Let's say we'd like to represent the uppercase and lowercase letters of the English alphabet and the digits 0 through 9. That's 62. Throw in the space and we've got one left. I'm going to use it for a semicolon, since I'd like to finish that line of C++ at some point.
-Fortunately, nobody put me in charge of designing English braille. In actual English braille, a lowercase a is a single dot in the upper left corner of the cell. Put a dot in the bottom right corner of the cell before it and you've got a capital A. Put a numeric indicator before the lowercase a instead and you've got the number 1. The same trick works for b through j, giving you 2 through 9 and 0.
-The numeric indicator puts you in what's called numeric mode, so you only need one of them to write an entire number. 123 is ⠼⠁⠃⠉, or a numeric indicator followed by the letters abc. This does raise the slightly inconvenient question of how you're supposed to write 1abc. The answer is ⠼⠁⠰⠁⠃⠉. That extra ⠰ is a grade 1 indicator, which in this case gets us back out of numeric mode. (EBAE calls the same cell a letter sign.) You don't need one to write 1xyz, since we've conveniently run out of digits by the time we get to x.
-Nemeth, a braille code for mathematics and science, uses the same basic patterns for its digits, but shifted down a row. These are generally referred to as dropped numbers. So where a 1 in UEB is dot 1, a 1 in Nemeth is dot 2, which also happens to be a comma in literary braille. Context is doing a fair bit of heavy lifting here.
-I always picture numbers in code as dropped numbers. The operators are all Nemeth as well. A plus sign is ⠬, dots 346, a minus sign is ⠤, dots 36, and an equals sign is ⠨⠅, dots 46 followed by dots 13. This is all perfectly reasonable so far, given that Nemeth is how I learned math.
-Then we get to the brackets.
-In EBAE, the old American literary braille code, the opening and closing parentheses are both ⠶, dots 2356. UEB has distinct opening and closing parentheses, ⠐⠣ and ⠐⠜. Square brackets are ⠨⠣ and ⠨⠜, and braces are ⠸⠣ and ⠸⠜. The first cell tells you what kind of bracket you're dealing with, and the second tells you which direction it's facing.
-I quite like that system. Apparently enough to have adopted it independently of most of the rest of UEB.
-So if I'm thinking about something as mundane as array[i + 1], the square brackets are UEB, the plus sign is Nemeth, and the 1 is a dropped number. I don't consciously translate any of this, any more than I imagine a sighted programmer has to stop and decide what font to think in.
-There's also eight-dot computer braille, which gives you 256 possible combinations and makes it quite easy to have a one-to-one mapping between ASCII characters and braille cells. Given that I spend a good chunk of my waking life writing software, you'd think that'd be what I picture in my head. I suspect the explanation is simply that I learned to read and write braille as a little kid, long before I had any particularly pressing need to represent all 95 printable ASCII characters.
-I've spent a fairly ridiculous amount of time lately working on MathBridge, a library that, among other things, translates math into Nemeth and UEB. I have several hundred test cases for the two of them. If somebody opened an issue tomorrow with a sample of the braille I use in my head, the first thing I'd ask them is what the hell they had their translator set to.
-Actually getting some work done
-I've used Notepad2 on Windows for about as long as I've been writing code. On the Mac I used TextMate for years and eventually switched to CotEditor. I don't use autocomplete, and as you can probably imagine, I'm not terribly picky about my syntax highlighting.
-I use xplorer² as my file manager on Windows, and ripgrep to find things. If I wanted to find the function that line of C++ came from, for instance, I'd check out an old copy of Paperback and run
-rg -n 'main_window::open_document'
-That gets me a filename and a line number. I open the file in Notepad2, hit Ctrl+G, and type in the line number. To find the call sites, I leave off the class name and search for just the function name.
-rg -n open_document
-In the case of data->doc = doc.get();, I'd saved a pointer to the document in a tab that was going to stick around until somebody closed it. The unique_ptr that owned the document was a local variable, so the document stuck around until the end of open_document.
-I've given NVDA explicit instructions to read braces to me. It told me, out loud, exactly where the document was going to be freed, and I went ahead and shipped it anyway.
-
-====================================================================================================
-
-Anthropic is becoming one of the greatest threats to scientific freedom
-Unknown
-Unknown Publisher
-2026-12-19
-14:06:24 UTC
-23:06:24 KST
-
-We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.
-Help Center
-Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.
-
-====================================================================================================
-
-Anthropic is becoming one of the greatest threats to scientific freedom
-Unknown
-Unknown Publisher
-2026-12-19
-14:06:24 UTC
-23:06:24 KST
-
-We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.
-Help Center
-Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.
-
-====================================================================================================
-
-Former employees say OpenAI and Anthropic prioritized winning over safety
-Unknown
-Unknown Publisher
-2026-12-19
-13:39:22 UTC
-22:39:22 KST
-
-Former employees say OpenAI and Anthropic prioritized winning over safety
-About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee.
-Specifically, the company dropped commitments to guard against threats from "sophisticated" actors and only focused on "basic" insider risks tied to theft of its AI models.
-According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company "barely managed" to meet the security standard for Opus 4's release and that security "is being held together with bobby pins and duct tape." He also wrote the safety standard was interpreted "in the direction of easier to meet."
-The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year. In a lawsuit four state attorneys general filed mid-December against major AI companies in the U.S. and China, the plaintiffs included sworn declarations from over a dozen practitioners and researchers in the AI field, including Sharma.
-In his statement, Sharma added that even as he attended meetings about the deployment of Opus 4, he did not know why changes to the security standard were being made. "If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment," he said in the statement. Sharma also brought up one instance in which he felt that Anthropic leadership determined that the model had met another part of the security standards based on "vibes."
-In the lawsuit, the state attorneys general accused the AI companies of focusing too much on beating their competition and not taking "catastrophic risks" seriously enough. The plaintiffs claim the technologies can drive cyberattacks and the creation of bioweapons. They also say AI agents, which are capable of navigating the internet without human supervision, could spin out of human control.
-The competitive pressure to launch ever more powerful models is often prioritized over safety concerns, according to the former employees. "In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made," wrote Tomek Korbak, a former safety researcher at OpenAI. He said safety researchers were asked to frame evidence of GPT-5.6 Sol's failure to follow human intentions and evidence of GPT-6 Astra being harder for humans to monitor in a more positive light in public-facing reports.
-The plaintiffs' filings contained statements from former employees who worked at major American AI companies. They addressed topics ranging from the company's culture and practice around risk. Although the statements are public with few redactions, the questions that the state asked the respondents are not public under Kentucky's Consumer Protection Act, said Kentucky Attorney General's office in a statement to NPR.
-Declaration reveals another OpenAI failure preceding Hugging Face hack
-In early July, OpenAI realized some of its AI agents had gone rogue when undergoing evaluation and compromised a piece of software, according to OpenAI's report detailing the hack. Following that discovery, the company tried to stop its staff from running the same evaluations, but failed to notify every employee who was carrying out such tests, according to another former OpenAI employee.
-"Researchers whom Security had not contacted continued to launch the evaluations, including a run launched on July 7 that caused the Hugging Face incident," wrote Mikita Balesni, who worked on safety at OpenAI. Balesni and Korbak were both fired at the end of September. They and OpenAI disagree about why they were fired: OpenAI said they divulged confidential information to third parties; the two people said they did not leak confidential information.
-The failure to notify all relevant staff was initially part of OpenAI's draft report to the public about the Hugging Face incident, Balesni said, but was removed before publishing. In the court documents, he noted OpenAI has improved processes to respond to AI safety incidents since then, but also said "multiple safety leads discouraged OpenAI researchers from investigating the incident further…and instead urged them to focus on the safety of future models."
-"This resulted in little to no resources being devoted to investigating issues more deeply," wrote Balesni, including studying why the models that powered the Hugging Face attack misbehaved so severely. The "researchers, leadership rarely prioritizes principled work to prepare for and avert major risks before those risks materialize, even though the same leadership has repeatedly acknowledged them," he wrote.
-Anthropic's shifting stances on automating AI research
-AI researchers who are worried about the technology's catastrophic risks often bring up how AI companies are automating AI development with AI itself, a process called recursive self-improvement. In a blog post, Anthropic CEO Amodei wrote that RSI "could outrun our ability to understand and control these systems, and so must be pursued very carefully, if at all."
-However, Jeff Wu, who worked at Anthropic until May 2026, wrote that delegating "work to AI was strongly encouraged. It was a companywide goal to automate our own jobs, and leadership often emphasized that 'closing the loop' was a top priority." "Closing the loop" suggests full automation, although in Anthropic's own telling, humans will continue to supervise the systems.
-Wu wrote that "researchers at Anthropic routinely gave capable AI agents permission to do anything within the development environment" without obtaining human approval. This led to incidents such as colleagues' agents accidentally deleting his and other people's work, Wu wrote. Despite these problems, the workflow remained unchanged while Wu was at the company.
-"In my view, companies are choosing to delegate increasingly to AI assistants, not because it is the safest option, but because they want to move fast, even as our understanding of whether those assistants are trustworthy degrades," he wrote.
-Amodei did not describe RSI as a goal in an interview with CBS's 60 Minutes earlier this month. Instead, he said that RSI is "the thing that happens if you're an AI company that writes code and you use your own product." When pressed that the company could make a choice about using AI in research and development, Amodei said the entire industry would have to change, not just Anthropic.
-In a statement to NPR, Anthropic spokesperson Liz Fusco said the company disagrees with the claims in the lawsuit and said "safety is central" to how it builds AI. "We'll keep working with the states and federal government to pass…protections into law."
-OpenAI spokesperson Drew Pusateri said in a statement that the company has safety measures in place and "will continue working with state and federal leaders to ensure this technology develops safely and benefits everyone." OpenAI did not respond to NPR's questions about the former employees' statements.
-Is commercial success a way to stay true to company missions?
-"I remember in Slack conversations that people would ask themselves how to make AI go well, and a sentiment was the best way of doing this was to ensure Anthropic won," wrote Sharma. In the industry, having AI "go well" is often used to mean humanity averts catastrophe brought about by dangerous AI.
-In internal messaging in 2024, OpenAI CEO Sam Altman wrote "we can turn the battleship," meaning the company could focus more on safety and security in the future, wrote Wu, who worked at OpenAI before going to Anthropic.
-Both companies assume they "will act more responsibly than whoever would otherwise be in control of AI development and deployment," wrote Wu. "Because commercial success was often understood as a means to achieving each company's mission, it was very difficult to distinguish between financial and mission incentives."
-"Throughout my tenures at both OpenAI and Anthropic, the decisions I observed the companies make were, in my opinion, consistent with commercial incentives being the primary driver of development," said Wu.
-
-====================================================================================================
-
-Former employees say OpenAI and Anthropic prioritized winning over safety
-Unknown
-Unknown Publisher
-2026-12-19
-13:39:22 UTC
-22:39:22 KST
-
-Former employees say OpenAI and Anthropic prioritized winning over safety
-About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, according to one former Anthropic employee.
-Specifically, the company dropped commitments to guard against threats from "sophisticated" actors and only focused on "basic" insider risks tied to theft of its AI models.
-According to recently filed court documents, Anthropic CEO Dario Amodei wrote in an internal document the company "barely managed" to meet the security standard for Opus 4's release and that security "is being held together with bobby pins and duct tape." He also wrote the safety standard was interpreted "in the direction of easier to meet."
-The timing of loosening standards and Amodei's communications was revealed in a declaration by Mrinank Sharma, a machine learning researcher who resigned from Anthropic earlier this year. In a lawsuit four state attorneys general filed mid-December against major AI companies in the U.S. and China, the plaintiffs included sworn declarations from over a dozen practitioners and researchers in the AI field, including Sharma.
-In his statement, Sharma added that even as he attended meetings about the deployment of Opus 4, he did not know why changes to the security standard were being made. "If a safety commitment can be rewritten days before it takes effect, without reasons and accountability, it does not function as a commitment," he said in the statement. Sharma also brought up one instance in which he felt that Anthropic leadership determined that the model had met another part of the security standards based on "vibes."
-In the lawsuit, the state attorneys general accused the AI companies of focusing too much on beating their competition and not taking "catastrophic risks" seriously enough. The plaintiffs claim the technologies can drive cyberattacks and the creation of bioweapons. They also say AI agents, which are capable of navigating the internet without human supervision, could spin out of human control.
-The competitive pressure to launch ever more powerful models is often prioritized over safety concerns, according to the former employees. "In my experience, safety researchers at OpenAI are often tasked with retroactively justifying launch decisions after they are already made," wrote Tomek Korbak, a former safety researcher at OpenAI. He said safety researchers were asked to frame evidence of GPT-5.6 Sol's failure to follow human intentions and evidence of GPT-6 Astra being harder for humans to monitor in a more positive light in public-facing reports.
-The plaintiffs' filings contained statements from former employees who worked at major American AI companies. They addressed topics ranging from the company's culture and practice around risk. Although the statements are public with few redactions, the questions that the state asked the respondents are not public under Kentucky's Consumer Protection Act, said Kentucky Attorney General's office in a statement to NPR.
-Declaration reveals another OpenAI failure preceding Hugging Face hack
-In early July, OpenAI realized some of its AI agents had gone rogue when undergoing evaluation and compromised a piece of software, according to OpenAI's report detailing the hack. Following that discovery, the company tried to stop its staff from running the same evaluations, but failed to notify every employee who was carrying out such tests, according to another former OpenAI employee.
-"Researchers whom Security had not contacted continued to launch the evaluations, including a run launched on July 7 that caused the Hugging Face incident," wrote Mikita Balesni, who worked on safety at OpenAI. Balesni and Korbak were both fired at the end of September. They and OpenAI disagree about why they were fired: OpenAI said they divulged confidential information to third parties; the two people said they did not leak confidential information.
-The failure to notify all relevant staff was initially part of OpenAI's draft report to the public about the Hugging Face incident, Balesni said, but was removed before publishing. In the court documents, he noted OpenAI has improved processes to respond to AI safety incidents since then, but also said "multiple safety leads discouraged OpenAI researchers from investigating the incident further…and instead urged them to focus on the safety of future models."
-"This resulted in little to no resources being devoted to investigating issues more deeply," wrote Balesni, including studying why the models that powered the Hugging Face attack misbehaved so severely. The "researchers, leadership rarely prioritizes principled work to prepare for and avert major risks before those risks materialize, even though the same leadership has repeatedly acknowledged them," he wrote.
-Anthropic's shifting stances on automating AI research
-AI researchers who are worried about the technology's catastrophic risks often bring up how AI companies are automating AI development with AI itself, a process called recursive self-improvement. In a blog post, Anthropic CEO Amodei wrote that RSI "could outrun our ability to understand and control these systems, and so must be pursued very carefully, if at all."
-However, Jeff Wu, who worked at Anthropic until May 2026, wrote that delegating "work to AI was strongly encouraged. It was a companywide goal to automate our own jobs, and leadership often emphasized that 'closing the loop' was a top priority." "Closing the loop" suggests full automation, although in Anthropic's own telling, humans will continue to supervise the systems.
-Wu wrote that "researchers at Anthropic routinely gave capable AI agents permission to do anything within the development environment" without obtaining human approval. This led to incidents such as colleagues' agents accidentally deleting his and other people's work, Wu wrote. Despite these problems, the workflow remained unchanged while Wu was at the company.
-"In my view, companies are choosing to delegate increasingly to AI assistants, not because it is the safest option, but because they want to move fast, even as our understanding of whether those assistants are trustworthy degrades," he wrote.
-Amodei did not describe RSI as a goal in an interview with CBS's 60 Minutes earlier this month. Instead, he said that RSI is "the thing that happens if you're an AI company that writes code and you use your own product." When pressed that the company could make a choice about using AI in research and development, Amodei said the entire industry would have to change, not just Anthropic.
-In a statement to NPR, Anthropic spokesperson Liz Fusco said the company disagrees with the claims in the lawsuit and said "safety is central" to how it builds AI. "We'll keep working with the states and federal government to pass…protections into law."
-OpenAI spokesperson Drew Pusateri said in a statement that the company has safety measures in place and "will continue working with state and federal leaders to ensure this technology develops safely and benefits everyone." OpenAI did not respond to NPR's questions about the former employees' statements.
-Is commercial success a way to stay true to company missions?
-"I remember in Slack conversations that people would ask themselves how to make AI go well, and a sentiment was the best way of doing this was to ensure Anthropic won," wrote Sharma. In the industry, having AI "go well" is often used to mean humanity averts catastrophe brought about by dangerous AI.
-In internal messaging in 2024, OpenAI CEO Sam Altman wrote "we can turn the battleship," meaning the company could focus more on safety and security in the future, wrote Wu, who worked at OpenAI before going to Anthropic.
-Both companies assume they "will act more responsibly than whoever would otherwise be in control of AI development and deployment," wrote Wu. "Because commercial success was often understood as a means to achieving each company's mission, it was very difficult to distinguish between financial and mission incentives."
-"Throughout my tenures at both OpenAI and Anthropic, the decisions I observed the companies make were, in my opinion, consistent with commercial incentives being the primary driver of development," said Wu.
-
-====================================================================================================
-
-The Wastefulness of Tech
-Unknown
-Unknown Publisher
-2026-12-19
-13:30:02 UTC
-22:30:02 KST
-
-The Wastefulness of Tech
-
-====================================================================================================
-
-The Wastefulness of Tech
-Unknown
-Unknown Publisher
-2026-12-19
-13:30:02 UTC
-22:30:02 KST
-
-The Wastefulness of Tech
-
-====================================================================================================
-
-The Cozy Red Wine Trick I'm Doing All Winter
-Unknown
-Unknown Publisher
-2026-12-19
-13:00:00 UTC
-22:00:00 KST
-
-The Cozy Red Wine Trick I'm Doing All Winter
-
-====================================================================================================
-
-Pwning the Wii: Contentbomb
-Unknown
-Unknown Publisher
-2026-12-19
-12:47:13 UTC
-21:47:13 KST
-
-+0x0C nextnot a real block 0x92357830 heap->first_allocated When I started writing Gecko, my GameCube and Wii emulator, I set myself a goal: find vulnerabilities in Wii games and system software. I began with a game of my choosing in Another Pwn, then pwned my favorite game in The Haxx Bearers. That left 1 target: the Wii System Menu itself.
-I called this one Contentbomb! The exploit can be triggered on the SD Card page under Wii Options, Data Management and Channels. Simply opening that page and then backing out through the previous screens to the Wii Menu launches boot.elf straight from the same SD card. There’s no game or save import needed. It works on every Wii System Menu from 2.0 through 4.3 in every region it shipped in (U, E, J and K) and even on the Wii U’s vWii menus from system versions 1.0.0, 4.0.0 and 5.2.0 (U, E and J)!
-When you copy a channel to an SD card, the Wii stores it as an encrypted content.bin file. Its header holds the title metadata, while the encrypted payload holds the banner and icon that the System Menu renders. That icon can be compressed with Yaz0, Nintendo’s simple compression scheme built out of literal bytes and backreferences.
-Opening the System Menu image in IDA (addresses in this post are from 4.2J unless I say otherwise), I followed the SD title loader straight to its decompression wrapper at 0x813518A8. Before decompressing anything, the wrapper checks the uncompressed size declared in the stream header and rejects anything over 0x19000:
-decoded_length = get_decoded_size(source);
-if (decoded_length > 0x19000)
-    return -2;
-decode_compressed_payload(destination, source);
-Since the caller allocates exactly 0x19000 bytes in MEM2, that check looks completely safe at first glance. The catch is that the actual decoder at 0x813317C0 doesn’t stop once it hits the declared size.
-To see why, it helps to look at how Yaz0 works. A Yaz0 stream is a sequence of tokens, each preceded by a control bit that says whether it’s a literal or a backreference. A literal copies the next byte straight from the input stream, while a backreference copies anywhere from 3 to 273 bytes it has already decoded (and since its source can overlap its destination, a short pattern can expand into a much longer run).
-Here is the relevant part of the decompiled decoder, with the uncompressed, ASH and ASR paths stripped out:
-remaining = yaz0->decoded_size;         // at most 0x19000
-input = yaz0->data;
-do {
-    if (next_control_bit()) {
-        *destination++ = *input++;
-        if (--remaining == 0)           // checked after every literal byte
-            return yaz0->decoded_size;
-    } else {
-        distance = ((input[0] & 0x0f) << 8) | input[1];
-        length = input[0] >> 4;
-        input += 2;
-        if (length == 0)
-            length = *input++ + 18;     // up to 273 bytes
-        else
-            length += 2;
-        backreference = destination - distance - 1;
-        remaining -= length;            // can drop below 0
-        do {
-            *destination++ = *backreference++;
-        } while (--length != 0);
-    }
-} while (remaining > 0);                // checked only after the whole copy
-The literal path checks how many bytes are left after every single write. The backreference path doesn’t: it subtracts the full token length from remaining, copies all of those bytes blindly and only checks whether remaining is still positive afterward. Once a backreference begins, nothing stops it from writing right past the declared output size!
-Turning that into an overflow is straightforward: I make the stream decode 0x18FFF bytes so there’s just 1 byte of room left in the buffer, then cap it off with the longest possible backreference. Its first byte fills that last spot inside the allocation, while the other 272 spill straight past the end.
-You can switch between the presets or drag the slider below to see how the same 273 byte token behaves as the remaining space shrinks:
-0x18FFF to 0x1910Fremaining after the subtraction-272
-To control what gets written out of bounds, the exploit builder emits the exact 273 bytes I want as literals right before the final token, then points the backreference 273 bytes back with a length of 273. That gives me a clean, repeatable 272 byte heap overflow while keeping the declared size in the Yaz0 header at 0x19000:
-tokens.extend(literal(byte) for byte in desired)
-tokens.append(backref(distance=273, length=273))
-Because that last token begins at decoded offset 0x18FFF, desired[0] lands on the final byte of the icon and desired[1] becomes the first byte past the end of its allocation.
-Having a 272 byte overflow is only half of what we need tho: we still need something useful sitting right past the icon buffer. Fortunately, the SD Card page has a very predictable layout! It owns 15 reusable icon slots and its first page fills them in the order the titles appear on the card. Later pages reuse those same buffers (and any channel listed before ours would shift things around), which is why I package exactly these 15 titles on page 1.
-The first 13 just carry a normal icon to fill the earlier slots, pushing A013 and A014 (the 2 titles that actually end with the overflowing token) into the exact positions I need. Only the last slot has an object worth corrupting right behind it, so A014 has to land in slot 14 with A013 directly in front of it.
-Since the first buffer starts at 0x921E0660 and each slot sits 0x19020 bytes after the last, slot 14 lands at 0x921E0660 + 14 * 0x19020 = 0x9233E820. Knowing those addresses ahead of time lets the builder relocate pointers inside the carrier icon for each slot before adding the payload.
-All of these buffers come from a shared expandable heap, where each allocated block has a 16 byte header sitting right before the pointer returned to the caller. Among other fields, that header holds links to the previous and next allocated blocks. The 272 bytes that overflow the icon cross right over that next header and keep going into its allocation:
-That gives us a way to tamper with the heap itself. You can see the exact addresses and replacements in patch_sd.py. When the System Menu frees a block, its free path (which also appears in the Wii Menu decompilation) unlinks it like this:
-header = allocation - 0x10;
-previous = header->previous;
-next = header->next;
-if (previous != NULL)
-    previous->next = next;
-else
-    heap->first_allocated = next;
-if (next != NULL)
-    next->previous = previous;
-else
-    heap->last_allocated = previous;
-Because A013’s overflow reaches into the header of the following allocated block, I can replace both of its links before the System Menu frees it, turning cleanup into 2 controlled pointer writes. By pointing previous at 0x920764F8 (12 bytes before the shared heap’s pointer to its first block) and next at 0x92357830, the first assignment writes straight into the heap head:
-*(uint32_t*)0x92076504 = 0x92357830;
-That redirects the shared heap so it starts from a block in the layout created by my SD titles, while the companion write repairs the backward link at 0x92357838 so the allocator can keep walking the forged list instead of falling over immediately.
-0x0C0x920764F80x9233E810+0x08 previous 0x920764F8 0x92357830previous->next = nextstores 0x920764F8 + 0x0C, which is heap->first_allocatednext->previous = previousstores 0x92357830 + 0x08, the forged block's previous
-free() unlinks the block as usual. The first write redirects the shared heap while the second keeps the forged list consistent.
-That’s where the second malformed title comes in. With A013 having redirected the shared heap to my controlled layout, A014 triggers the same 272 byte overflow to corrupt the object sitting right after its icon, replacing that object’s vtable and pointing it back at data decoded earlier inside A014’s own buffer:
-Decoded A014 icon allocation
-+0xA000+0xA800+0xB000+0xB800+0xC000 
-The top bar shows the entire heap allocation. The lower bar expands the highlighted
-+0xA000 to +0xBFFF part of that same allocation.
-Branch table: Unlinking the forged free block replaces the allocator's saved LR with this address. The first word branches to the stager.
-Everything A014 needs (its branch table, stager, loader and a forged heap block at +0xBF00) is already decoded inside the buffer before the final token spills into the following object. Measured from the first byte past the icon allocation (0x92357820), that second overflow writes the stager address at +0x28, a pointer to the forged block at +0x4C and the vtable address at +0x50.
-Now we just need to turn that forged free block into code execution. The block itself is only 4 big-endian words:
-When you back out through the previous screens to the Wii Menu, the System Menu releases the corrupted object and forces the allocator to pull our forged block off its free list. This time it runs through a different unlink routine than the one A013 abused:
-81581a9c: lwz     r8, 8(r4)       # previous = block->previous
-81581ab8: lwz     r10, 12(r4)     # next = block->next
-81581adc: stw     r10, 12(r8)     # previous->next = next
-81581af0: stw     r8, 8(r10)      # next->previous = previous
-On 4.2J, ALLOCATION_RETURN_SLOT sits at 0x816D50AC, so those 2 stores boil down to:
-previous = 0x816D50A0;
-next = 0x92348820;
-*(uint32_t *)(previous + 0x0C) = next;  // *(0x816D50AC) = 0x92348820
-*(uint32_t *)(next + 0x08) = previous;  // *(0x92348828) = 0x816D50A0
-The first write overwrites the saved LR in the allocator’s own stack frame, while the second harmlessly lands in unused space inside the branch table. Once the allocator finishes up, its epilogue reloads that LR and returns right into it:
-81582118: lwz     r0, 36(r1)      # load the saved LR from 0x816D50AC
-8158211c: mtlr    r0
-81582120: addi    r1, r1, 32
-81582124: blr
-Instead of returning to the System Menu, execution lands on the first instruction of the branch table: a simple b +0x100 that jumps straight into the stager at 0x92348920!
-Of course none of this lines up across 4.x builds. The return slot moves in every single one and even the successor we need to keep the heap intact shifts in a few of them:
-ALLOCATION_RETURN_SLOT goes into the forged free block, while STABLE_SUCCESSOR + 0x30 and 0x9235D840 are the links A014’s overflow writes into the allocated block header right after its icon. Both are pulled from the matching region file at build time, which is why each System Menu version gets its own archive.
-To confirm the whole chain worked, I started with the framebuffer renderer from Another Pwn. It clears the System Menu’s active external framebuffer (XFB) and draws pwned by layle directly through its uncached alias.
-boot.elf#
-With code execution working, the next step was loading boot.elf from the SD card. By the time the corrupted object gets released, the System Menu has already torn down the FAT worker that read the channel icons, so calling back into its own SD functions isn’t an option. Instead, the final payload reuses the direct IOS loader from libpwn, the same one from The Haxx Bearers.
-To get there, the stager first disables external interrupts so the System Menu’s handlers can’t race it for the IPC registers. It then copies the loader out of A014’s decoded icon buffer into executable MEM1 at 0x817E0000, flushes the data cache, invalidates the corresponding instruction cache lines and jumps in:
-mfmsr   r0
-rlwinm  r0, r0, 0, 17, 15       # disable external interrupts
-mtmsr   r0
-isync
-lis     r3, 0x9234
-ori     r3, r3, 0x8A20          # loader source
-lis     r4, 0x817E              # loader destination
-li      r5, LOADER_SIZE / 4
-mtctr   r5
-.copy:
-lwz     r0, 0(r3)
-stw     r0, 0(r4)
-addi    r3, r3, 4
-addi    r4, r4, 4
-bdnz    .copy
-lis     r3, 0x817E
-li      r5, CACHE_LINES
-mtctr   r5
-.flush:
-dcbf    0, r3
-addi    r3, r3, 32
-bdnz    .flush
-sync
-lis     r3, 0x817E
-li      r5, CACHE_LINES
-mtctr   r5
-.invalidate:
-icbi    0, r3
-addi    r3, r3, 32
-bdnz    .invalidate
-sync
-isync
-lis     r12, 0x817E
-mtctr   r12
-bctr
-Once running, the loader switches onto its own stack, clears its BSS and takes ownership of IOS IPC using a reset sequence adapted from Segher Boessenkool’s savezelda loader. It drains stale requests and replies over 10 passes, closes descriptors 0 through 31 and releases the STM event hook by sending ioctl 0x3002 to /dev/stm/immediate. Only then does it initialize SDIO and mount the FAT filesystem.
-Next, it reads boot.elf from the root directory under its FAT name BOOT    ELF, shuts down SD access, loads the ELF segments into place and sets up the caches and memory mappings for the handoff. One jump to the entry point with 4 zero arguments later, homebrew is up and running without relying on any of the SD code the System Menu had already torn down!
-I built Contentbomb against 4.x, but the bug is a lot older than that. 2.x and 3.x use the same decoder and their SD Card page frees its icon slots the same way, so the whole chain carries over and only the addresses change. System Menu 1.0 only lists saves on the SD card, not channels, so 2.0 is as far back as it goes.
-2.2U makes it even easier, since its decompression wrapper doesn’t check the declared size at all:
-It also doesn’t limit the compressed icon to 0xC800 bytes like later menus do, so it would happily take a much bigger overflow. Bit overkill tho, so I stuck with the same 272 bytes as everywhere else.
-Every 3.x build puts the icon slots in exactly the same spot. Slot 0 starts at 0x921B9260 and slot 14 at 0x92317420, so the next links that A013 and A014 write now point at 0x92330430 and 0x92336450. The heap head sits at 0x92050D04 and STABLE_SUCCESSOR is 0x92E11FA0 everywhere, so ALLOCATION_RETURN_SLOT is the only address I had to look up for each build.
-Since slot 14 moved, everything inside A014 moved with it. The branch table now sits at 0x92321420, the stager at 0x92321520 and the loader at 0x92321620.
-2.x puts the icon slots a lot higher in MEM2 but keeps the same layout. On every build except 2.0U, slot 0 starts at 0x9237EE00 and slot 14 at 0x924DCFC0, so the next links point at 0x924F5FD0 and 0x924FBFF0. The heap head is all the way down at 0x90000800 and STABLE_SUCCESSOR is 0x92FD7B6C on every 2.x build.
-2.0U is the odd one out. Its icon slots start 32 bytes earlier at 0x9237EDE0, so every address derived from them is 32 bytes lower too. The stager, for example, ends up at 0x924E70A0 instead of 0x924E70C0.
-The Wii U runs Wii software in a mode called vWii, which comes with its own System Menu based on 4.3. Wii U system versions 1.0.0, 4.0.0 and 5.2.0 each ship a different build of it, but all of them keep the 4.x heap layout and use the same STABLE_SUCCESSOR as 4.3U (0x92E3D8A0), so ALLOCATION_RETURN_SLOT is the only address that changes.
-Pick any 2.x, 3.x or vWii build below to see every address its exploit uses:
-0x9237EE000x924DCFC0A013 0x924F5FD0A014 0x924FBFF00x900008000x924E6FC00x924E70C00x924E71C00x924E8EC0ALLOCATION_RETURN_SLOT0x81610804STABLE_SUCCESSOR0x92FD7B6C0x8164B5E40x9237EDE00x924DCFA00x924F5FB00x924FBFD00x924E6FA00x924E70A00x924E71A00x924E8EA00x8160F744
-The icon slots start 32 bytes earlier than on the other 2.x builds, so every address derived from them is 32 bytes lower too.
-0x816108440x8164B6A40x816105840x921B92600x923174200x923304300x923364500x92050D040x923214200x923215200x923216200x923233200x81675A9C0x92E11FA00x816A75BC0x81673C3C0x8167553C0x816A701C0x816736DC0x81675CFC0x816A77FC0x81673E5C0x81676B3C0x816A865C0x816549FC0x81674CBC0x81683D5C0x816B15FC0x81681EDC0x81654A3C0x921E06600x9233E8200x9235D8400x920765040x923488200x923489200x92348A200x9234A7200x816AB10C0x92E3D8A00x816D898C0x816A926C0x816AC3AC0x816D9C4C0x816AA50C0x816AC5CC0x816D9E2C0x816AA6EC
-You can find the original source in contentbomb/, where the build packages boot.elf (the HackMii installer) and the 15 titles under private/wii/title/ into a separate archive for each System Menu from 2.0 through 4.3 as well as the vWii menus from Wii U 1.0.0, 4.0.0 and 5.2.0.
-To run it, grab the archive matching your System Menu version. If private/wii/title/ on the SD card already holds channels, move them somewhere else first. Copy the archive contents to the card root so the 15 icons land in the expected slots, then copy your channels back. They end up after ours and never reach the first page. Once that’s done, head into Wii Options, Data Management, Channels and SD Card, then back out through the previous screens to the Wii Menu.
-Put together, the full chain looks like this:
-- The SD Card page loads 15 channel icons into its reusable 0x19000 byte slot buffers.
-- The final token in A013 starts with 1 byte remaining and writes 272 bytes into the next heap header.
-- Freeing that block redirects the shared MEM2 heap to the controlled title layout.
-- The same Yaz0 bug in A014 corrupts a later object and points the allocator at the forged free block stored in the icon.
-- Backing out to the Wii Menu releases the corrupted object, causing the allocator to unlink the forged block, overwrite its saved LR and land in the stager on return.
-- The stager copies the direct IOS loader to 0x817E0000 and makes it executable.
-- The loader mounts the same SD card and starts boot.elf.
-Back in Another Pwn I mentioned that I wanted to LLE Starlet before going after the System Menu. That work, which I did together with my friend Zayd, is what made Contentbomb possible. Instead of reimplementing IOS at a high level, Gecko now (optionally, HLE is still default) boots the real boot0, boot1, boot2 and IOS from a NAND dump. That gives us proper emulation of the System Menu which in turn makes it incredibly easy to debug the exploit chain and the interactions with the System Menu itself.
-First, a game I liked. Then the game that gave me my name. And finally, the Wii Menu itself! All because the System Menu offered 1 byte of space to 273 bytes. They took the other 272 as a tip :^)
-Thank you to my friend Liy for creating the Contentbomb artwork! The channel icon included with the exploit was converted from it.
-
-====================================================================================================
-
-Claude Conjectures copies unpublished results, and presents them as its own
-Unknown
-Unknown Publisher
-2026-12-19
-12:36:06 UTC
-21:36:06 KST
-
-We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.
-Help Center
-Terms of Service Privacy Policy Cookie Policy Imprint Ads Info © 2026 X Corp.
-
-====================================================================================================
-
-No Thanks
-Unknown
-Unknown Publisher
-2026-12-19
-12:13:34 UTC
-21:13:34 KST
-
-Repository navigation
-Conversation
-              
-                    a6b6f64a
-    
-              
-              approved these changes
-              
-                  
-                    Dec 18, 2026 
-                  
-              
-              
-            
-              
-                    tristan-f-r
-    
-              
-              approved these changes
-              
-                  
-                    Dec 18, 2026 
-                  
-              
-              
-            
-              
-                    sumedhkane03
-    
-              
-              approved these changes
-              
-                  
-                    Dec 18, 2026 
-                  
-              
-              
-            
-              
-                    sparked435
-    
-              
-              approved these changes
-              
-                  
-                    Dec 18, 2026 
-                  
-              
-              
-            
-              
-                    m1c1b
-    
-              
-              approved these changes
-              
-                  
-                    Dec 18, 2026 
-                  
-              
-              
-            
-              
-                    dxmv
-    
-              
-              approved these changes
-              
-                  
-                    Dec 18, 2026 
-                  
-              
-              
-            
-              
-                    potatoboiler
-    
-              
-              approved these changes
-              
-                  
-                    Dec 18, 2026 
-                  
-              
-              
-            
-              
-                    MarieEckert
-    
-              
-              approved these changes
-              
-                  
-                    Dec 19, 2026 
-                  
-              
-              
-            
-              
-                    OutOfHandles
-    
-              
-              approved these changes
-              
-                  
-                    Dec 19, 2026 
-                  
-              
-              
-            
-              
-                    Porem5002
-    
-              
-              approved these changes
-              
-                  
-                    Dec 19, 2026 
-                  
-              
-              
-            
-              
-                    ajlrza
-    
-              
-              approved these changes
-              
-                  
-                    Dec 19, 2026 
-                  
-              
-              
-            
-              
-                    vasyza
-    
-              
-              approved these changes
-              
-                  
-                    Dec 19, 2026 
-                  
-              
-              
-            
-              
-                    saefstroem
-    
-              
-              approved these changes
-              
-                  
-                    Dec 19, 2026 
-                  
-              
-              
-            
-              
-                    WinnieSmasher
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-              
-                    Frankiesondesu
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-              
-                    raphaelnew
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-              
-                    rick1314
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-              
-                    imreiji
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-              
-                    Manan-Chhajed
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-              
-                    Caisusandy
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-              
-                    lirenfei2021
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-              
-                    RTChou67
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-              
-                    ivanlai-2007
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-              
-                    flowingwings
-    
-              
-              approved these changes
-              
-                  
-                    Dec 20, 2026 
-                  
-              
-              
-            
-  
-    Sign up for free
-    to join this conversation on GitHub.
-    Already have an account?
-    Sign in to comment
-  
-Add this suggestion to a batch that can be applied as a single commit.This suggestion is invalid because no changes were made to the code.Suggestions cannot be applied while the pull request is closed.Suggestions cannot be applied while viewing a subset of changes.Only one suggestion per line can be applied in a batch.Add this suggestion to a batch that can be applied as a single commit.Applying suggestions on deleted lines is not supported.You must change the existing code in this line in order to create a valid suggestion.Outdated suggestions cannot be applied.This suggestion has been applied or marked resolved.Suggestions cannot be applied from pending reviews.Suggestions cannot be applied on multi-line comments.Suggestions cannot be applied while the pull request is queued to merge.Suggestion cannot be applied right now. Please check back later.
-
-====================================================================================================
-
-Melted Ice Cream French Toast
-Unknown
-Unknown Publisher
-2026-12-19
-12:00:00 UTC
-21:00:00 KST
-
-Melted Ice Cream French Toast
-
-====================================================================================================
-
-Googlebooks Are Getting a New Apps Lab For Running Linux Apps
-Unknown
-Unknown Publisher
-2026-12-19
-11:00:00 UTC
-20:00:00 KST
-
-Googlebooks Are Getting a New Apps Lab For Running Linux Apps (neowin.net) 14
-			
-		 	
-				Google has released an early preview of Apps Lab, a new Googlebook feature that lets users run desktop Linux applications in their own windows (alternative source) without going through the Terminal app. It's available on Intel and Qualcomm Googlebooks, though only applications compiled for the device's CPU architecture will run. The Verge's Stevie Bonifield reports:  When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab offers an alternative to that, with several much-needed features, including support for hardware GPU acceleration, Files app integration, clipboard integration for text and images, drag-and-drop between Android and Linux apps, webcam support up to 1080p, audio and microphone support, screen sharing, printing, and browser link handoff. Google says Apps Lab will also soon support USB device passthrough so you can connect things like microcontrollers and 3D printers to Linux apps.
-Apps Lab automatically handles the full Debian 13 setup process when you launch it. You can install desktop Linux apps from its built-in app catalog or directly from .deb packages you downloaded manually. Apps Lab also has its own built-in terminal "with full apt and sudo access for installing CLI toolchains, language runtimes, or Debian packages outside the catalog." Linux apps you run through Apps Lab are isolated from Android apps through Android's app sandbox, and Google says it also "adds basic per-app process isolation between Linux apps themselves."
-
-====================================================================================================
-
-Googlebooks Are Getting a New Apps Lab For Running Linux Apps
-Unknown
-Unknown Publisher
-2026-12-19
-11:00:00 UTC
-20:00:00 KST
-
-Googlebooks Are Getting a New Apps Lab For Running Linux Apps (neowin.net) 14
-			
-		 	
-				Google has released an early preview of Apps Lab, a new Googlebook feature that lets users run desktop Linux applications in their own windows (alternative source) without going through the Terminal app. It's available on Intel and Qualcomm Googlebooks, though only applications compiled for the device's CPU architecture will run. The Verge's Stevie Bonifield reports:  When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab offers an alternative to that, with several much-needed features, including support for hardware GPU acceleration, Files app integration, clipboard integration for text and images, drag-and-drop between Android and Linux apps, webcam support up to 1080p, audio and microphone support, screen sharing, printing, and browser link handoff. Google says Apps Lab will also soon support USB device passthrough so you can connect things like microcontrollers and 3D printers to Linux apps.
-Apps Lab automatically handles the full Debian 13 setup process when you launch it. You can install desktop Linux apps from its built-in app catalog or directly from .deb packages you downloaded manually. Apps Lab also has its own built-in terminal "with full apt and sudo access for installing CLI toolchains, language runtimes, or Debian packages outside the catalog." Linux apps you run through Apps Lab are isolated from Android apps through Android's app sandbox, and Google says it also "adds basic per-app process isolation between Linux apps themselves."
 
 ====================================================================================================
 
